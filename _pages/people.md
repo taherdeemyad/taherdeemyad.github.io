@@ -60,7 +60,7 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 
 </div>
 </div>
-
+</div>
 
 <style>
 .rapid-people-grid {
