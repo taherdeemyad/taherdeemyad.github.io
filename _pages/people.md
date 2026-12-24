@@ -416,7 +416,6 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 <img src="/images/Kyler%20Bingham.png" alt="Kyler Bingham" loading="lazy">
 <h3>Kyler Bingham, M.S.</h3>
 <p>
-Former Graduate Researcher<br>
 Idaho State University
 </p>
 </div>
@@ -425,7 +424,6 @@ Idaho State University
 <img src="/images/Sara%20Sourani%20Yancheshmeh.jpg" alt="Sara Sourani Yancheshmeh" loading="lazy">
 <h3>Sara Sourani Yancheshmeh, M.S.</h3>
 <p>
-Former Graduate Researcher<br>
 Idaho State University
 </p>
 </div>
@@ -434,7 +432,6 @@ Idaho State University
 <img src="/images/Amir%20Hafezi.png" alt="Amir Hafezi" loading="lazy">
 <h3>Amir Hafezi, M.S.</h3>
 <p>
-Former Graduate Researcher<br>
 Idaho State University
 </p>
 </div>
@@ -443,7 +440,6 @@ Idaho State University
 <img src="/images/Safal%20Lama.jpg" alt="Safal Lama" loading="lazy">
 <h3>Safal Lama, M.S.</h3>
 <p>
-Former Graduate Researcher<br>
 Idaho State University
 </p>
 </div>
@@ -452,7 +448,6 @@ Idaho State University
 <img src="/images/Shaibal%20Das.jpg" alt="Shaibal Das" loading="lazy">
 <h3>Shaibal Das</h3>
 <p>
-Former Graduate Researcher<br>
 Idaho State University
 </p>
 </div>
@@ -471,7 +466,6 @@ Idaho State University
 <img src="/images/James%20Glencoe.jpg" alt="James Glencoe" loading="lazy">
 <h3>James Glencoe</h3>
 <p>
-Former Undergraduate Researcher<br>
 Idaho State University
 </p>
 </div>
