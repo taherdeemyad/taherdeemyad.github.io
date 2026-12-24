@@ -1,3 +1,4 @@
+
 ---
 layout: single
 title: ""
@@ -36,11 +37,12 @@ classes: wide
   margin: 20px 0 15px;
 }
 
-.rapid-contact-intro {
+.rapid-contact .rapid-contact-intro {
   text-align: center;
   font-size: 17px;
   color: #555;
-  max-width: 950px;
+  width: 100%;
+  max-width: none;
   margin: 0 auto 45px;
   line-height: 1.7;
 }
@@ -60,33 +62,43 @@ classes: wide
   margin: 0 0 30px;
 }
 
-/* CONTACT INFORMATION AND CAMPUS PHOTO */
+/* THREE-COLUMN CONTACT LAYOUT */
 
 .rapid-contact-main {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 60px;
+  grid-template-columns: minmax(0, 0.9fr)
+                         minmax(0, 1.2fr)
+                         minmax(0, 1.5fr);
+  gap: 35px;
   align-items: center;
-  margin-bottom: 45px;
+  margin: 40px 0 45px;
 }
 
-.rapid-contact-info h2 {
-  color: #17324d;
-  font-size: 27px;
-  margin: 0 0 25px;
+/* LEFT COLUMN: FACULTY INFORMATION */
+
+.rapid-contact-info {
+  padding-right: 25px;
+  border-right: 1px solid #dce3e9;
 }
 
 .rapid-contact-name {
   color: #17324d;
-  font-size: 23px;
+  font-size: 25px;
   font-weight: 700;
-  margin-bottom: 7px;
+  margin-bottom: 12px;
+  line-height: 1.4;
 }
 
 .rapid-contact-position {
   font-size: 16px;
-  line-height: 1.7;
-  margin-bottom: 25px;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+/* MIDDLE COLUMN: CONTACT DETAILS */
+
+.rapid-contact-details {
+  padding: 0 10px;
 }
 
 .rapid-contact-detail {
@@ -96,6 +108,10 @@ classes: wide
   margin-bottom: 20px;
   font-size: 16px;
   line-height: 1.7;
+}
+
+.rapid-contact-detail:last-child {
+  margin-bottom: 0;
 }
 
 .rapid-contact-detail i {
@@ -114,12 +130,14 @@ classes: wide
 
 .rapid-contact-detail a {
   font-weight: 500;
+  overflow-wrap: anywhere;
 }
 
-/* CAMPUS PHOTOGRAPH */
+/* RIGHT COLUMN: CAMPUS PHOTOGRAPH */
 
 .rapid-campus-photo {
   width: 100%;
+  min-width: 0;
 }
 
 .rapid-campus-photo img {
@@ -175,7 +193,7 @@ classes: wide
   margin-bottom: 0;
 }
 
-/* MAP */
+/* CAMPUS MAP */
 
 .rapid-map-container {
   width: 100%;
@@ -201,23 +219,31 @@ classes: wide
   margin-right: 5px;
 }
 
-/* RESPONSIVE LAYOUT */
+/* RESPONSIVE LAYOUT: TABLETS */
 
-@media screen and (max-width: 900px) {
+@media screen and (max-width: 1100px) {
 
   .rapid-contact-main {
+    grid-template-columns: minmax(0, 1fr)
+                           minmax(0, 1.3fr);
     gap: 30px;
+  }
+
+  .rapid-campus-photo {
+    grid-column: 1 / -1;
+  }
+
+  .rapid-campus-photo img {
+    height: 350px;
   }
 
   .rapid-opportunity-grid {
     column-gap: 35px;
   }
 
-  .rapid-campus-photo img {
-    height: 300px;
-  }
-
 }
+
+/* RESPONSIVE LAYOUT: MOBILE DEVICES */
 
 @media screen and (max-width: 650px) {
 
@@ -229,23 +255,46 @@ classes: wide
     font-size: 30px;
   }
 
-  .rapid-contact-intro {
+  .rapid-contact .rapid-contact-intro {
     font-size: 15px;
     margin-bottom: 30px;
   }
 
   .rapid-contact-main {
-    grid-template-columns: 1fr;
-    gap: 30px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+  }
+
+  .rapid-contact-info {
+    border-right: none;
+    padding-right: 0;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #dce3e9;
+  }
+
+  .rapid-contact-name {
+    font-size: 23px;
+  }
+
+  .rapid-contact-details {
+    padding: 0;
+  }
+
+  .rapid-campus-photo {
+    grid-column: auto;
+  }
+
+  .rapid-campus-photo img {
+    height: 250px;
   }
 
   .rapid-opportunity-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     row-gap: 30px;
   }
 
-  .rapid-contact-section h2,
-  .rapid-contact-info h2 {
+  .rapid-contact-section h2 {
     font-size: 24px;
   }
 
@@ -256,10 +305,6 @@ classes: wide
   .rapid-opportunity p,
   .rapid-contact-detail {
     font-size: 15px;
-  }
-
-  .rapid-campus-photo img {
-    height: 250px;
   }
 
   .rapid-map-container iframe {
@@ -284,13 +329,13 @@ academic institutions, and industry partners interested in
 research and collaboration with RAPID Lab.
 </p>
 
-<!-- CONTACT INFORMATION -->
+<!-- THREE-COLUMN CONTACT INFORMATION -->
 
 <div class="rapid-contact-main">
 
-<div class="rapid-contact-info">
+<!-- LEFT COLUMN: FACULTY INFORMATION -->
 
-<h2>Contact Information</h2>
+<div class="rapid-contact-info">
 
 <div class="rapid-contact-name">
 Dr. Taher Deemyad
@@ -303,6 +348,14 @@ Director, RAPID Lab
 <br>
 South Dakota Mines
 </div>
+
+</div>
+
+<!-- MIDDLE COLUMN: CONTACT DETAILS -->
+
+<div class="rapid-contact-details">
+
+<!-- EMAIL -->
 
 <div class="rapid-contact-detail">
 
@@ -318,6 +371,8 @@ Taher.Deemyad@sdsmt.edu
 
 </div>
 
+<!-- FACULTY OFFICE -->
+
 <div class="rapid-contact-detail">
 
 <i class="fas fa-building"></i>
@@ -330,6 +385,8 @@ Classroom Building (CM), Room 321
 
 </div>
 
+<!-- LABORATORY LOCATION -->
+
 <div class="rapid-contact-detail">
 
 <i class="fas fa-map-marker-alt"></i>
@@ -341,6 +398,8 @@ Classroom Building (CM), Room 102
 </div>
 
 </div>
+
+<!-- MAILING ADDRESS -->
 
 <div class="rapid-contact-detail">
 
@@ -362,7 +421,7 @@ Rapid City, SD 57701, USA
 
 </div>
 
-<!-- CAMPUS PHOTOGRAPH -->
+<!-- RIGHT COLUMN: CAMPUS PHOTOGRAPH -->
 
 <div class="rapid-campus-photo">
 
