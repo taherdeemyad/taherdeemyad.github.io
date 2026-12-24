@@ -1,12 +1,855 @@
 ---
-layout: archive
-title: "Teaching"
+layout: single
+title: ""
 permalink: /teaching/
-author_profile: true
+author_profile: false
+classes: wide
 ---
 
-{% include base_path %}
+<style>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+/* MAIN TEACHING PAGE */
+
+.rapid-teaching {
+  max-width: 1500px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+  color: #444;
+}
+
+.rapid-teaching a {
+  color: #16849b !important;
+  text-decoration: none;
+}
+
+.rapid-teaching a:hover {
+  color: #17324d !important;
+  text-decoration: underline;
+}
+
+/* MAIN HEADING */
+
+.rapid-teaching-heading {
+  text-align: center;
+  color: #17324d;
+  font-size: 36px;
+  margin: 20px 0 15px;
+}
+
+.rapid-teaching .rapid-teaching-intro {
+  width: 100%;
+  max-width: none;
+  text-align: center;
+  font-size: 17px;
+  color: #555;
+  line-height: 1.7;
+  margin: 0 auto 40px;
+}
+
+/* PAGE NAVIGATION */
+
+.rapid-teaching-navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px 45px;
+  padding: 20px 0;
+  margin: 30px 0 45px;
+  border-top: 1px solid #dce3e9;
+  border-bottom: 1px solid #dce3e9;
+}
+
+.rapid-teaching-navigation a {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* UNIVERSITY SECTIONS */
+
+.rapid-teaching-section {
+  margin: 45px 0;
+  scroll-margin-top: 30px;
+}
+
+.rapid-teaching-section h2 {
+  font-size: 28px;
+  color: #17324d;
+  font-weight: 600;
+  margin: 0 0 5px;
+}
+
+.rapid-teaching-period {
+  color: #16849b;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+/* INDIVIDUAL COURSE */
+
+.rapid-course {
+  display: grid;
+  grid-template-columns: 65px minmax(0, 1fr);
+  gap: 25px;
+  padding: 30px 0;
+  border-top: 1px solid #dce3e9;
+}
+
+.rapid-course-icon {
+  color: #16849b;
+  font-size: 38px;
+  text-align: center;
+  padding-top: 5px;
+}
+
+.rapid-course-content {
+  min-width: 0;
+}
+
+.rapid-course-content h3 {
+  font-size: 23px;
+  color: #17324d;
+  font-weight: 700;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.rapid-course-meta {
+  color: #16849b;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.rapid-course-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 15px;
+  max-width: none;
+}
+
+.rapid-course-content h4 {
+  color: #17324d;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 20px 0 12px;
+}
+
+/* COURSE TOPICS */
+
+.rapid-course-topics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 35px;
+  row-gap: 8px;
+  max-width: 1100px;
+  margin-bottom: 20px;
+}
+
+.rapid-course-topic {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.rapid-course-topic i {
+  color: #16849b;
+  font-size: 14px;
+  padding-top: 5px;
+  flex-shrink: 0;
+}
+
+/* COURSE RESOURCES */
+
+.rapid-course-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 30px;
+  margin-top: 20px;
+}
+
+.rapid-course-resources a {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.rapid-course-resources i {
+  margin-right: 7px;
+  font-size: 17px;
+}
+
+/* PLANNED COURSES */
+
+.rapid-planned-heading {
+  color: #17324d;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 35px 0 15px;
+}
+
+.rapid-planned-course {
+  display: grid;
+  grid-template-columns: 65px minmax(0, 1fr);
+  gap: 25px;
+  padding: 25px 0;
+  border-top: 1px solid #dce3e9;
+  border-bottom: 1px solid #dce3e9;
+}
+
+.rapid-planned-label {
+  color: #666;
+  font-size: 15px;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+/* PREVIOUS TEACHING EXPERIENCE */
+
+.rapid-previous-heading {
+  font-size: 19px;
+  color: #17324d;
+  font-weight: 600;
+  margin: 30px 0 15px;
+}
+
+.rapid-teaching-table {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.rapid-teaching-table th {
+  background: #f3f6f8;
+  color: #17324d;
+  font-weight: 600;
+  text-align: left;
+  padding: 13px 18px;
+  border: none;
+  border-bottom: 2px solid #dce3e9;
+}
+
+.rapid-teaching-table td {
+  padding: 13px 18px;
+  border: none;
+  border-bottom: 1px solid #e6e9ec;
+  line-height: 1.6;
+}
+
+.rapid-teaching-table th:first-child {
+  width: 30%;
+}
+
+.rapid-teaching-table td:first-child {
+  color: #16849b;
+  font-weight: 600;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media screen and (max-width: 900px) {
+
+  .rapid-course,
+  .rapid-planned-course {
+    grid-template-columns: 45px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .rapid-course-icon {
+    font-size: 30px;
+  }
+
+  .rapid-course-topics {
+    column-gap: 20px;
+  }
+
+}
+
+@media screen and (max-width: 650px) {
+
+  .rapid-teaching {
+    padding: 0 5px;
+  }
+
+  .rapid-teaching-heading {
+    font-size: 30px;
+  }
+
+  .rapid-teaching .rapid-teaching-intro {
+    font-size: 15px;
+  }
+
+  .rapid-teaching-section h2 {
+    font-size: 24px;
+  }
+
+  .rapid-course,
+  .rapid-planned-course {
+    grid-template-columns: 30px minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .rapid-course-icon {
+    font-size: 25px;
+  }
+
+  .rapid-course-content h3 {
+    font-size: 20px;
+  }
+
+  .rapid-course-meta {
+    font-size: 14px;
+  }
+
+  .rapid-course-content p,
+  .rapid-course-topic {
+    font-size: 15px;
+  }
+
+  .rapid-course-topics {
+    grid-template-columns: 1fr;
+  }
+
+  .rapid-teaching-table {
+    font-size: 14px;
+  }
+
+  .rapid-teaching-table th,
+  .rapid-teaching-table td {
+    padding: 10px;
+    overflow-wrap: anywhere;
+  }
+
+  .rapid-teaching-table th:first-child {
+    width: 36%;
+  }
+
+}
+
+</style>
+
+<!-- MAIN TEACHING PAGE -->
+
+<div class="rapid-teaching" markdown="0">
+
+<h1 class="rapid-teaching-heading">
+Teaching &amp; Education
+</h1>
+
+<p class="rapid-teaching-intro">
+Bridging engineering theory and practice through analytical modeling,
+computational design, hands-on experimentation, and project-based learning.
+</p>
+
+<!-- PAGE NAVIGATION -->
+
+<div class="rapid-teaching-navigation">
+
+<a href="#south-dakota-mines">
+South Dakota Mines
+</a>
+
+<a href="#planned-courses">
+Planned Courses
+</a>
+
+<a href="#idaho-state-university">
+Previous Teaching Experience
+</a>
+
+</div>
+
+<!-- SOUTH DAKOTA MINES -->
+
+<section class="rapid-teaching-section" id="south-dakota-mines">
+
+<h2>Teaching at South Dakota Mines</h2>
+
+<div class="rapid-teaching-period">
+2025 – Present
+</div>
+
+<!-- COURSE 1: MECHATRONICS -->
+
+<div class="rapid-course">
+
+<div class="rapid-course-icon">
+<i class="fas fa-microchip"></i>
+</div>
+
+<div class="rapid-course-content">
+
+<h3>Mechatronics &amp; Measurement Systems</h3>
+
+<div class="rapid-course-meta">
+ME/EE/CENG 351/L | Undergraduate | 4 Credits
+</div>
+
+<p>
+An interdisciplinary course integrating mechanical,
+electrical, computer, and control engineering through
+analytical instruction, laboratory experimentation,
+and team-based system development. Students apply
+engineering principles to the design, implementation,
+and evaluation of integrated mechatronic systems.
+</p>
+
+<h4>Key Topics</h4>
+
+<div class="rapid-course-topics">
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Mechanical and electromechanical systems
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Sensors and actuators
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Electronic circuits
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Digital logic
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Microcontroller programming
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Measurement and signal processing
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Feedback control systems
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Autonomous systems and integration
+</div>
+
+</div>
+
+<p>
+<strong>Engineering Tools:</strong>
+Arduino, embedded programming, electronic instrumentation,
+and physical prototyping.
+</p>
+
+<p>
+<strong>Teaching Format:</strong>
+Lectures, laboratory sessions, hands-on experimentation,
+and semester-long team design projects.
+</p>
+
+<div class="rapid-course-resources">
+
+<a href="{{ '/files/teaching/mechatronics-syllabus.pdf' | relative_url }}"
+target="_blank" rel="noopener noreferrer">
+
+<i class="fas fa-file-pdf"></i>
+Course Syllabus
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- COURSE 2: FUNDAMENTALS OF ROBOTICS -->
+
+<div class="rapid-course">
+
+<div class="rapid-course-icon">
+<i class="fas fa-robot"></i>
+</div>
+
+<div class="rapid-course-content">
+
+<h3>Fundamentals of Robotics</h3>
+
+<div class="rapid-course-meta">
+ME 492/592 | Undergraduate &amp; Graduate | 3 Credits
+</div>
+
+<p>
+An introduction to the mathematical, geometric, and
+mechanical foundations of robotic systems, emphasizing
+the modeling, analysis, simulation, and design of robotic
+manipulators. Students develop analytical and computational
+skills for solving fundamental robotics problems.
+</p>
+
+<h4>Key Topics</h4>
+
+<div class="rapid-course-topics">
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Spatial transformations
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Forward kinematics
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Inverse kinematics
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Differential kinematics
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Jacobians and singularities
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Manipulator dynamics
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Trajectory planning
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Workspace analysis
+</div>
+
+</div>
+
+<p>
+<strong>Engineering Tools:</strong>
+MATLAB, robotics simulation, and computer-aided design.
+</p>
+
+<p>
+<strong>Teaching Format:</strong>
+Lectures, analytical and computational assignments,
+simulation exercises, and robotic system design projects.
+</p>
+
+<div class="rapid-course-resources">
+
+<a href="{{ '/files/teaching/robotics-syllabus.pdf' | relative_url }}"
+target="_blank" rel="noopener noreferrer">
+
+<i class="fas fa-file-pdf"></i>
+Course Syllabus
+
+</a>
+
+<a href="{{ '/files/teaching/robotics-overview.pdf' | relative_url }}"
+target="_blank" rel="noopener noreferrer">
+
+<i class="fas fa-file-alt"></i>
+Course Overview
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- COURSE 3: KINEMATICS AND DYNAMICS -->
+
+<div class="rapid-course">
+
+<div class="rapid-course-icon">
+<i class="fas fa-cogs"></i>
+</div>
+
+<div class="rapid-course-content">
+
+<h3>Kinematics &amp; Dynamics of Machinery</h3>
+
+<div class="rapid-course-meta">
+ME 492/592 | Undergraduate &amp; Graduate | 3 Credits
+</div>
+
+<p>
+Analytical and computational design of mechanical systems,
+emphasizing motion and force transmission, mechanism
+analysis and synthesis, and practical engineering
+applications. Students integrate theoretical principles
+with computational modeling and mechanical system design.
+</p>
+
+<h4>Key Topics</h4>
+
+<div class="rapid-course-topics">
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Mechanism mobility and classification
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Linkage analysis
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Position, velocity, and acceleration analysis
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Kinematic synthesis
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Cam-follower systems
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Gears and gear trains
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Dynamic force analysis
+</div>
+
+<div class="rapid-course-topic">
+<i class="fas fa-check"></i>
+Balancing of machinery
+</div>
+
+</div>
+
+<p>
+<strong>Engineering Tools:</strong>
+MATLAB, Maple, GIM, and CAD-based motion analysis.
+</p>
+
+<p>
+<strong>Teaching Format:</strong>
+Analytical instruction, computational modeling,
+mechanism synthesis, engineering design,
+and prototype development.
+</p>
+
+<div class="rapid-course-resources">
+
+<a href="{{ '/files/teaching/machinery-syllabus.pdf' | relative_url }}"
+target="_blank" rel="noopener noreferrer">
+
+<i class="fas fa-file-pdf"></i>
+Course Syllabus
+
+</a>
+
+<a href="{{ '/files/teaching/machinery-overview.pdf' | relative_url }}"
+target="_blank" rel="noopener noreferrer">
+
+<i class="fas fa-file-alt"></i>
+Course Overview
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PLANNED COURSES -->
+
+<h3 class="rapid-planned-heading" id="planned-courses">
+Planned Courses
+</h3>
+
+<div class="rapid-planned-course">
+
+<div class="rapid-course-icon">
+<i class="fas fa-project-diagram"></i>
+</div>
+
+<div class="rapid-course-content">
+
+<h3>Advanced Kinematics</h3>
+
+<div class="rapid-course-meta">
+ME 692 | Graduate Level
+</div>
+
+<p>
+Advanced analytical and computational approaches to
+the kinematic analysis, synthesis, and design of
+complex mechanisms and robotic systems.
+</p>
+
+<div class="rapid-planned-label">
+Planned future offering. Course details to be announced.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PREVIOUS TEACHING EXPERIENCE -->
+
+<section class="rapid-teaching-section" id="idaho-state-university">
+
+<h2>Previous Teaching Experience</h2>
+
+<div class="rapid-teaching-period">
+Idaho State University | 2021 – 2025
+</div>
+
+<!-- UNDERGRADUATE COURSES -->
+
+<h3 class="rapid-previous-heading">
+Undergraduate Courses
+</h3>
+
+<table class="rapid-teaching-table">
+
+<thead>
+<tr>
+<th>Course Number</th>
+<th>Course Title</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>ME 1165</td>
+<td>Structured Programming</td>
+</tr>
+
+<tr>
+<td>ME 2220</td>
+<td>Engineering Dynamics</td>
+</tr>
+
+<tr>
+<td>ME 3320</td>
+<td>Kinematics and Dynamics of Machinery</td>
+</tr>
+
+<tr>
+<td>ME 3323</td>
+<td>Machine Design</td>
+</tr>
+
+<tr>
+<td>ME 3350</td>
+<td>Mechanics of Materials</td>
+</tr>
+
+</tbody>
+
+</table>
+
+<!-- UNDERGRADUATE AND GRADUATE COURSES -->
+
+<h3 class="rapid-previous-heading">
+Undergraduate &amp; Graduate Courses
+</h3>
+
+<table class="rapid-teaching-table">
+
+<thead>
+<tr>
+<th>Course Number</th>
+<th>Course Title</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>ME 4424/5524</td>
+<td>Introduction to Robotics</td>
+</tr>
+
+<tr>
+<td>ME 351, 4425/5525</td>
+<td>Mechatronics</td>
+</tr>
+
+<tr>
+<td>ME 4440/5540</td>
+<td>Vibration Analysis</td>
+</tr>
+
+</tbody>
+
+</table>
+
+<!-- GRADUATE COURSES -->
+
+<h3 class="rapid-previous-heading">
+Graduate Courses
+</h3>
+
+<table class="rapid-teaching-table">
+
+<thead>
+<tr>
+<th>Course Number</th>
+<th>Course Title</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>ME 6644</td>
+<td>Advanced Kinematic Design</td>
+</tr>
+
+<tr>
+<td>ME 6648</td>
+<td>Robotic Grasping and Manipulation</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- FUTURE STUDENT PROJECT SECTION -->
+
+<!-- FUTURE TEACHING PHILOSOPHY SECTION -->
+
+<!-- FUTURE MENTORSHIP AND ADVISING SECTION -->
+
+<!-- FUTURE EDUCATIONAL OUTREACH SECTION -->
+
+</div>
