@@ -60,3 +60,8 @@
 #main .sidebar {
     display: none !important;
 }
+/* Increase navigation menu font size */
+.masthead .greedy-nav .visible-links a {
+  font-size: 18px !important;
+  font-weight: 600;
+}
