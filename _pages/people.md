@@ -7,9 +7,10 @@ classes: wide
 ---
 
 
+
 <style>
 .rapid-faculty-section {
-  max-width: 1650px;
+  max-width: 1500px;
   margin: 0 auto 60px;
 }
 
@@ -21,8 +22,8 @@ classes: wide
 
 .rapid-faculty-grid {
   display: grid;
-  grid-template-columns: 210px 320px minmax(0, 1fr);
-  column-gap: 50px;
+  grid-template-columns: 210px 270px minmax(0, 1fr);
+  column-gap: 40px;
   align-items: start;
 }
 
@@ -32,29 +33,30 @@ classes: wide
   flex-direction: column;
   justify-content: flex-start;
   align-self: start;
-  gap: 45px;
+  gap: 30px;
   border-right: 1px solid #d5d5d5;
-  padding-right: 20px;
-  font-size: 17px;
+  padding: 20px 20px 30px 0;
+  font-size: 18px;
+  font-weight: 600;
 }
 
 .rapid-faculty-links a {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #16849b;
-  text-decoration: none;
+  color: #16849b !important;
+  text-decoration: underline !important;
 }
 
 .rapid-faculty-links a:hover {
-  color: #17324d;
-  text-decoration: underline;
+  color: #17324d !important;
 }
 
 .rapid-faculty-links i {
-  width: 24px;
+  width: 28px;
+  flex-shrink: 0;
   text-align: center;
-  font-size: 20px;
+  font-size: 28px;
 }
 
 /* Faculty photograph and information */
@@ -65,26 +67,37 @@ classes: wide
 }
 
 .rapid-faculty-profile h2 {
-  margin-top: 24px;
-  margin-bottom: 12px;
+  font-size: 21px;
+  margin-top: 18px;
+  margin-bottom: 10px;
+  color: #222;
 }
 
 .rapid-faculty-profile p {
-  line-height: 1.6;
+  font-size: 15px;
+  line-height: 1.5;
   margin-bottom: 0;
 }
 
 /* Biography */
 .rapid-faculty-bio {
   min-width: 0;
-  padding-left: 70px;
-  line-height: 1.7;
+  padding-left: 60px;
+  font-size: 16px;
+  line-height: 1.5;
   text-align: justify;
+  color: #333;
 }
 
 .rapid-faculty-bio h2 {
+  font-size: 22px;
   margin-top: 0;
   padding-top: 0;
+  color: #222;
+}
+
+.rapid-faculty-bio p {
+  margin-bottom: 18px;
 }
 
 .rapid-faculty-bio p:last-child {
@@ -94,8 +107,8 @@ classes: wide
 /* Responsive layout */
 @media screen and (max-width: 1200px) {
   .rapid-faculty-grid {
-    grid-template-columns: 180px 260px minmax(0, 1fr);
-    column-gap: 30px;
+    grid-template-columns: 190px 240px minmax(0, 1fr);
+    column-gap: 25px;
   }
 
   .rapid-faculty-bio {
@@ -105,8 +118,8 @@ classes: wide
 
 @media screen and (max-width: 900px) {
   .rapid-faculty-grid {
-    grid-template-columns: 180px minmax(0, 320px);
-    row-gap: 35px;
+    grid-template-columns: 190px minmax(0, 270px);
+    row-gap: 30px;
   }
 
   .rapid-faculty-bio {
@@ -118,7 +131,7 @@ classes: wide
 @media screen and (max-width: 600px) {
   .rapid-faculty-grid {
     grid-template-columns: 1fr;
-    row-gap: 30px;
+    row-gap: 25px;
   }
 
   .rapid-faculty-links {
@@ -128,7 +141,7 @@ classes: wide
   }
 
   .rapid-faculty-profile {
-    max-width: 320px;
+    max-width: 270px;
   }
 
   .rapid-faculty-bio {
