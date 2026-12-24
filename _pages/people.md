@@ -366,13 +366,13 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 <div class="rapid-person">
 <img src="/images/Hanieh%20Bazargani.jpg" alt="Hanieh Bazargani" loading="lazy">
 <h3>Khadijeh (Hanieh) Bazargani (M.S.)</h3>
-<p>Email: <a href="mailto:Khadijeh.Bazargani@mines.sdsmt.edu">EMAIL_ADDRESS</a></p>
+<p>Email: <a href="mailto:EMAIL_ADDRESS">Khadijeh.Bazargani@mines.sdsmt.edu</a></p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Gabriel Oluwatobi Ladipo" loading="lazy">
 <h3>Gabriel Oluwatobi Ladipo (M.S.)</h3>
-<p>Email: <a href="mailto:Gabriel.Ladipo@mines.sdsmt.edu">EMAIL_ADDRESS</a></p>
+<p>Email: <a href="mailto:EMAIL_ADDRESS">Gabriel.Ladipo@mines.sdsmt.edu</a></p>
 </div>
 
 </div>
