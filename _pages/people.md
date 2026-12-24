@@ -360,7 +360,7 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Semonti Banik" loading="lazy">
 <h3>Semonti Banik (M.S.)</h3>
-<p>Email: <a href="mailto:Semonti.Banik@mines.sdsmt.edu">EMAIL_ADDRESS</a></p>
+<p>Email: <a href="mailto:EMAIL_ADDRESS">Semonti.Banik@mines.sdsmt.edu</a></p>
 </div>
 
 <div class="rapid-person">
