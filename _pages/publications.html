@@ -171,6 +171,28 @@ classes: wide
   font-weight: 500;
 }
 
+/* PATENT INFORMATION */
+
+.rapid-patent-details {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  margin-top: 4px;
+}
+
+.rapid-patent-granted {
+  color: #237447;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.rapid-patent-application {
+  color: #666;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
 /* RESPONSIVE LAYOUT */
 
 @media screen and (max-width: 900px) {
@@ -220,14 +242,15 @@ classes: wide
   }
 
   .rapid-pub-authors,
-  .rapid-pub-venue {
+  .rapid-pub-venue,
+  .rapid-patent-details {
     font-size: 14px;
   }
 }
 
 </style>
 
-<!-- PUBLICATION DATA -->
+<!-- JOURNAL PUBLICATION DATA -->
 
 {% capture journal_data %}
 2026|Design and Development of a Lightweight Foldable Robotic Arm with Straight-Line Motion for UAV Manipulation|Kyler C. Bingham, Taher Deemyad|AgriEngineering, 8(6), 233, 2026.|
@@ -236,6 +259,8 @@ classes: wide
 2023|Design and Implementation of a Compliant Gripper for Form Closure of Diverse Objects|Kyler C. Bingham, Matthew Hessler, Safal Lama, Taher Deemyad|Applied Sciences, 13(17), 9677, 2023.|https://doi.org/10.3390/app13179677
 2023|Using a Rotary Spring-Driven Gripper to Manipulate Objects of Diverse Sizes and Shapes|Safal Lama, Taher Deemyad|Applied Sciences, 13(14), 8444, 2023.|
 {% endcapture %}
+
+<!-- CONFERENCE PUBLICATION DATA -->
 
 {% capture conference_data %}
 2026|Spatial Characterization of Tri-Axial Magnetometers Under Near-Field Magnetic Excitation|Semonti Banik, Khadijeh Bazargani, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2026.
@@ -265,15 +290,8 @@ classes: wide
 2018|Coupling Mechanisms for Multi-Fingered Robotic Hands with Skew Axes|Taher Deemyad, Neda Hassan Zadeh, Alba Perez-Gracia|4th IFToMM Symposium on Mechanism Design for Robotics (MEDER), pp. 344–352, Springer, 2018.
 {% endcapture %}
 
-{% capture patent_data %}
-2024|Drone Mechanism Including Foldable Arm and Compressible Gripper|Taher Deemyad, Kyler Bingham, Matthew Hessler, Safal Lama|U.S. Non-Provisional Patent Application No. 18/768,507. Filed July 11, 2024.
-2023|Pin Array Rotary Gripper|Taher Deemyad, Safal Lama|U.S. Provisional Patent Application No. 63/514,458. Filed July 19, 2023.
-2023|Lightweight Foldable Robotic Arm for Drones|Taher Deemyad, Wesley Thomas, Parker Wegrowski, Jacob Lemrick, Kyler Bingham, Anish Sebastian|U.S. Non-Provisional Patent Application No. 18/316,532. Filed May 12, 2023.
-{% endcapture %}
-
 {% assign journals = journal_data | strip | newline_to_br | split: '<br />' %}
 {% assign conferences = conference_data | strip | newline_to_br | split: '<br />' %}
-{% assign patents = patent_data | strip | newline_to_br | split: '<br />' %}
 {% assign total_papers = journals.size | plus: conferences.size %}
 
 <!-- MAIN PAGE -->
@@ -321,8 +339,8 @@ classes: wide
 </div>
 
 <div class="rapid-pub-stat">
-<div class="rapid-pub-number">{{ patents.size }}</div>
-<div class="rapid-pub-label">Patent Applications</div>
+<div class="rapid-pub-number">1</div>
+<div class="rapid-pub-label">Granted Patent</div>
 </div>
 
 <div class="rapid-pub-stat">
@@ -442,34 +460,133 @@ classes: wide
 
 <section class="rapid-pub-section" id="patents">
 
-<h2>Patents &amp; Intellectual Property ({{ patents.size }})</h2>
+<h2>Patents &amp; Intellectual Property (3)</h2>
 
-{% for entry in patents %}
-{% assign patent = entry | strip | split: '|' %}
+<!-- GRANTED PATENT -->
 
 <div class="rapid-pub-item">
 
-<div class="rapid-pub-year">{{ patent[0] }}</div>
+<div class="rapid-pub-year">2026</div>
 
 <div class="rapid-pub-content">
 
 <div class="rapid-pub-title">
-{{ patent[1] | escape }}
+Drone Mechanism Including Foldable Arm and Compressible Gripper
 </div>
 
 <div class="rapid-pub-authors">
-{{ patent[2] | escape }}
+Taher Deemyad, Kyler Bingham, Matthew Hessler, Safal Lama, Christopher Zakrevski
 </div>
 
 <div class="rapid-pub-venue">
-{{ patent[3] | escape }}
+U.S. Patent No. 12,766,703 (US12766703B2)
 </div>
+
+<div class="rapid-patent-details">
+Assignee: Idaho State University
+<br>
+Application No. 18/768,507
+<br>
+Granted: October 20, 2026
+</div>
+
+<div class="rapid-patent-granted">
+<i class="fas fa-check-circle"></i> Granted &amp; Active
+</div>
+
+<div class="rapid-pub-links">
+
+<a href="https://patents.google.com/patent/US12766703B2/en" target="_blank" rel="noopener noreferrer">
+<i class="fas fa-external-link-alt"></i> View Granted Patent
+</a>
+
+<a href="https://patents.google.com/patent/US20250026006A1/en" target="_blank" rel="noopener noreferrer">
+<i class="fas fa-file-alt"></i> Published Application
+</a>
 
 </div>
 
 </div>
 
-{% endfor %}
+</div>
+
+<!-- PUBLISHED PATENT APPLICATION -->
+
+<div class="rapid-pub-item">
+
+<div class="rapid-pub-year">2023</div>
+
+<div class="rapid-pub-content">
+
+<div class="rapid-pub-title">
+Lightweight Foldable Robotic Arm for Drones
+</div>
+
+<div class="rapid-pub-authors">
+Taher Deemyad, Parker Wegrowski, Jacob Lemrick, Wesley Thomas, Kyler Bingham, Anish Sebastian
+</div>
+
+<div class="rapid-pub-venue">
+U.S. Patent Application Publication No. US20230365280A1
+</div>
+
+<div class="rapid-patent-details">
+Assignee: Idaho State University
+<br>
+Application No. 18/316,532
+<br>
+Filed: May 12, 2023
+<br>
+Published: November 16, 2023
+</div>
+
+<div class="rapid-patent-application">
+Published Patent Application — Abandoned
+</div>
+
+<div class="rapid-pub-links">
+
+<a href="https://patents.google.com/patent/US20230365280A1/en" target="_blank" rel="noopener noreferrer">
+<i class="fas fa-external-link-alt"></i> View Published Application
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PROVISIONAL PATENT APPLICATION -->
+
+<div class="rapid-pub-item">
+
+<div class="rapid-pub-year">2023</div>
+
+<div class="rapid-pub-content">
+
+<div class="rapid-pub-title">
+Pin Array Rotary Gripper
+</div>
+
+<div class="rapid-pub-authors">
+Taher Deemyad, Safal Lama
+</div>
+
+<div class="rapid-pub-venue">
+U.S. Provisional Patent Application No. 63/514,458
+</div>
+
+<div class="rapid-patent-details">
+Filed: July 19, 2023
+</div>
+
+<div class="rapid-patent-application">
+Provisional Patent Application
+</div>
+
+</div>
+
+</div>
 
 </section>
 
