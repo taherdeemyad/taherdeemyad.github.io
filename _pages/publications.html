@@ -1,36 +1,475 @@
 ---
-layout: archive
-title: "Publications"
+layout: single
+title: ""
 permalink: /publications/
-author_profile: true
+author_profile: false
+classes: wide
 ---
 
+<style>
+
+/* MAIN PUBLICATIONS PAGE */
+
+.rapid-publications {
+  max-width: 1500px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+}
+
+.rapid-publications a {
+  color: #16849b !important;
+}
+
+.rapid-publications a:hover {
+  color: #17324d !important;
+}
+
+/* MAIN HEADING */
+
+.rapid-pub-heading {
+  text-align: center;
+  color: #17324d;
+  font-size: 36px;
+  margin: 20px 0;
+}
+
+/* ACADEMIC PROFILE LINKS */
+
+.rapid-pub-profiles {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px 35px;
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+
+.rapid-pub-profiles a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.rapid-pub-profiles i {
+  margin-right: 6px;
+}
+
+/* RESEARCH STATISTICS */
+
+.rapid-pub-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1100px;
+  margin: 35px auto;
+  text-align: center;
+}
+
+.rapid-pub-stat {
+  padding: 15px 10px;
+  border-right: 1px solid #dce3e9;
+}
+
+.rapid-pub-stat:last-child {
+  border-right: none;
+}
+
+.rapid-pub-number {
+  font-size: 38px;
+  font-weight: 700;
+  color: #17324d;
+  line-height: 1.2;
+}
+
+.rapid-pub-label {
+  font-size: 16px;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* CATEGORY NAVIGATION */
+
+.rapid-pub-navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px 40px;
+  padding: 22px 0;
+  margin: 35px 0 50px;
+  border-top: 1px solid #dce3e9;
+  border-bottom: 1px solid #dce3e9;
+}
+
+.rapid-pub-navigation a {
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* SECTION HEADINGS */
+
+.rapid-pub-section {
+  margin: 50px 0;
+  scroll-margin-top: 30px;
+}
+
+.rapid-pub-section h2 {
+  color: #17324d;
+  font-size: 27px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #dce3e9;
+  margin-bottom: 5px;
+}
+
+/* INDIVIDUAL PUBLICATIONS */
+
+.rapid-pub-item {
+  display: grid;
+  grid-template-columns: 85px minmax(0, 1fr);
+  column-gap: 30px;
+  align-items: start;
+  padding: 22px 0;
+  border-bottom: 1px solid #e6e9ec;
+}
+
+.rapid-pub-year {
+  font-size: 18px;
+  font-weight: 700;
+  color: #16849b;
+  padding-top: 2px;
+}
+
+.rapid-pub-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #17324d;
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+
+.rapid-pub-authors {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 4px;
+}
+
+.rapid-pub-venue {
+  font-size: 16px;
+  color: #555;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.rapid-pub-links {
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+.rapid-pub-links a {
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media screen and (max-width: 900px) {
+  .rapid-pub-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 25px;
+  }
+
+  .rapid-pub-stat:nth-child(2) {
+    border-right: none;
+  }
+
+  .rapid-pub-item {
+    grid-template-columns: 65px minmax(0, 1fr);
+    column-gap: 20px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .rapid-publications {
+    padding: 0 5px;
+  }
+
+  .rapid-pub-heading {
+    font-size: 30px;
+  }
+
+  .rapid-pub-number {
+    font-size: 30px;
+  }
+
+  .rapid-pub-label {
+    font-size: 13px;
+  }
+
+  .rapid-pub-item {
+    grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: 12px;
+  }
+
+  .rapid-pub-year {
+    font-size: 15px;
+  }
+
+  .rapid-pub-title {
+    font-size: 16px;
+  }
+
+  .rapid-pub-authors,
+  .rapid-pub-venue {
+    font-size: 14px;
+  }
+}
+
+</style>
+
+<!-- PUBLICATION DATA -->
+
+{% capture journal_data %}
+2026|Design and Development of a Lightweight Foldable Robotic Arm with Straight-Line Motion for UAV Manipulation|Kyler C. Bingham, Taher Deemyad|AgriEngineering, 8(6), 233, 2026.|
+2024|Mobile Robot for Security Applications in Remotely Operated Advanced Reactors|Ujwal Sharma, Uma Shankar Medasetti, Taher Deemyad, Mustafa Mashal, Vaibhav Yadav|Applied Sciences, 14(6), 2552, 2024.|https://doi.org/10.3390/app14062552
+2024|Automation’s Impact on Agriculture: Opportunities, Challenges, and Economic Effects|Khadijeh Bazargani, Taher Deemyad|Robotics, 13(2), 33, 2024.|https://doi.org/10.3390/robotics13020033
+2023|Design and Implementation of a Compliant Gripper for Form Closure of Diverse Objects|Kyler C. Bingham, Matthew Hessler, Safal Lama, Taher Deemyad|Applied Sciences, 13(17), 9677, 2023.|https://doi.org/10.3390/app13179677
+2023|Using a Rotary Spring-Driven Gripper to Manipulate Objects of Diverse Sizes and Shapes|Safal Lama, Taher Deemyad|Applied Sciences, 13(14), 8444, 2023.|
+{% endcapture %}
+
+{% capture conference_data %}
+2026|Spatial Characterization of Tri-Axial Magnetometers Under Near-Field Magnetic Excitation|Semonti Banik, Khadijeh Bazargani, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2026.
+2026|Intrinsic Noise, Inter-Sensor Consistency, and Thermal Sensitivity Characterization of a Tri-Axial Magnetometer Array|Khadijeh Bazargani, Semonti Banik, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2026.
+2025|Adaptive Modular Prosthetic Wrists with Quick Swap, Full Rotation, and Electrical Connectivity|Kyler Bingham, James Glencoe, Khadijeh Bazargani, Christopher Zakrevski, Taher Deemyad|International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (IDETC/CIE), ASME, 2025.
+2025|Height-Adjustable AGV with Adaptive Suspension for Challenging Terrains|Michael Ladipo, Khadijeh Bazargani, Kyler Bingham, Sara Sourani Yancheshmeh, Taher Deemyad|International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (IDETC/CIE), ASME, 2025.
+2024|Development of an EMG-Controlled Wire Feeder Mechanism for Hand Amputees in TIG Welding|James Glencoe, Taher Deemyad|International Mechanical Engineering Congress and Exposition (IMECE), ASME, 2024.
+2024|Biomimetic Design and Development of an Oryctodromeus-Inspired Robotic Dinosaur Skeleton|Kyler Bingham, Amir Hafezi, Anish Thapa, Sara Sourani Yancheshmeh, Christopher Zakrevski, Matthew Berry, Shaibal Das, Payton Walker, Juan Cortez Lopez, Dominik Thompson, Robert J. Gay, Taher Deemyad|International Mechanical Engineering Congress and Exposition (IMECE), ASME, 2024.
+2024|Advanced Material Selection and Design Strategies for Optimized Robotic Systems|Kyler Bingham, Sara Sourani Yancheshmeh, Greesh Vaidya, Arya Ebrahimpour, Taher Deemyad|International Mechanical Engineering Congress and Exposition (IMECE), ASME, 2024.
+2024|Material, Torque, and Structural Study of a Foldable Robotic Arm for Aerial Drones|Kyler Bingham, Christopher Zakrevski, Taher Deemyad|International Mechanical Engineering Congress and Exposition (IMECE), ASME, 2024.
+2024|Optimizing Chassis Design for Autonomous Vehicles in Challenging Environments Based on Finite Element Analysis and Genetic Algorithm|Sara Sourani Yancheshmeh, Arya Ebrahimpour, Taher Deemyad|International Mechanical Engineering Congress and Exposition (IMECE), ASME, 2024.
+2024|A Review of Mobile Robot Technology for Security Applications at Nuclear Facilities|Ujwal Sharma, Uma Shankar Medasetti, Taher Deemyad, Mustafa Mashal, Vaibhav Yadav|Pacific Basin Nuclear Conference (PBNC), 2024.
+2024|Design and Kinematic Analysis of an Aerial Robotic Arm for Precision Agriculture|Kyler C. Bingham, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2024.
+2024|Autonomous Surveillance Breakthrough by Implementing Facial Recognition in Dog Robots|Amir Hafezi, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2024.
+2024|Innovative Automatic Tool Changing Mechanism for Robotic Arms|Shaibal Das, Matthew Berry, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2024.
+2024|Material Selection for a Custom Chassis Design|Sara Sourani Yancheshmeh, Anish Sebastian, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2024.
+2022|Lightweight Foldable Robotic Arm for Drones|Wesley Thomas, Parker Wegrowski, Jacob Lemrick, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2022.
+2022|Advanced Folding Robotic Arm for Quadcopters|Parker Wegrowski, Jacob Lemrick, Wesley Thomas, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2022.
+2022|Sarrus Linkage Aerial Drone Arm|Jacob Lemrick, Wesley Thomas, Parker Wegrowski, Taher Deemyad|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2022.
+2021|HSL Color Space for Potato Plant Detection in the Field|Taher Deemyad, Anish Sebastian|Fourth IEEE International Conference on Electrical, Computer and Communication Technologies (ICECCT), 2021.
+2021|Compression Analysis Tests for Prototypes Made of Different Polymers|Taher Deemyad, Vincent Akula, Anish Sebastian|International Mechanical Engineering Congress and Exposition (IMECE), ASME, 2021.
+2021|Mechanisms Design for the Hinge & Battery Lifetime Tests for a Prototype|Taher Deemyad, Vincent Akula, Anish Sebastian|International Mechanical Engineering Congress and Exposition (IMECE), ASME, 2021.
+2021|Mobile Manipulator and EOAT for In-Situ Virus Detection and Removal|Taher Deemyad, Anish Sebastian|5th IFToMM Symposium on Mechanism Design for Robotics (MEDER), Springer, 2021.
+2020|Singularity Design for RRSS Mechanism|Taher Deemyad, Omid Heidari, Alba Perez-Gracia|USCToMM Symposium on Mechanical Systems and Robotics (MSR), pp. 287–297, Springer, 2020.
+2020|Chassis Design and Analysis of an Autonomous Ground Vehicle (AGV) Using Genetic Algorithm|Taher Deemyad, Ryan Moeller, Anish Sebastian|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2020.
+2020|Autonomous Navigation of an Agricultural Robot Using RTK GPS and Pixhawk|Ryan Moeller, Taher Deemyad, Anish Sebastian|Intermountain Engineering, Technology, and Computing Conference (I-ETC), IEEE, 2020.
+2018|Coupling Mechanisms for Multi-Fingered Robotic Hands with Skew Axes|Taher Deemyad, Neda Hassan Zadeh, Alba Perez-Gracia|4th IFToMM Symposium on Mechanism Design for Robotics (MEDER), pp. 344–352, Springer, 2018.
+{% endcapture %}
+
+{% capture patent_data %}
+2024|Drone Mechanism Including Foldable Arm and Compressible Gripper|Taher Deemyad, Kyler Bingham, Matthew Hessler, Safal Lama|U.S. Non-Provisional Patent Application No. 18/768,507. Filed July 11, 2024.
+2023|Pin Array Rotary Gripper|Taher Deemyad, Safal Lama|U.S. Provisional Patent Application No. 63/514,458. Filed July 19, 2023.
+2023|Lightweight Foldable Robotic Arm for Drones|Taher Deemyad, Wesley Thomas, Parker Wegrowski, Jacob Lemrick, Kyler Bingham, Anish Sebastian|U.S. Non-Provisional Patent Application No. 18/316,532. Filed May 12, 2023.
+{% endcapture %}
+
+{% assign journals = journal_data | strip | newline_to_br | split: '<br />' %}
+{% assign conferences = conference_data | strip | newline_to_br | split: '<br />' %}
+{% assign patents = patent_data | strip | newline_to_br | split: '<br />' %}
+{% assign total_papers = journals.size | plus: conferences.size %}
+
+<!-- MAIN PAGE -->
+
+<div class="rapid-publications" markdown="0">
+
+<h1 class="rapid-pub-heading">Publications</h1>
+
+<!-- ACADEMIC PROFILE LINKS -->
+
+<div class="rapid-pub-profiles">
+
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+<a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">
+<i class="fas fa-graduation-cap"></i> Google Scholar
+</a>
 {% endif %}
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
+{% if site.author.orcid %}
+<a href="{{ site.author.orcid }}" target="_blank" rel="noopener noreferrer">
+<i class="fab fa-orcid"></i> ORCID
+</a>
 {% endif %}
 
+{% if site.author.researchgate %}
+<a href="{{ site.author.researchgate }}" target="_blank" rel="noopener noreferrer">
+<i class="fab fa-researchgate"></i> ResearchGate
+</a>
+{% endif %}
 
+</div>
 
+<!-- RESEARCH STATISTICS -->
+
+<div class="rapid-pub-stats">
+
+<div class="rapid-pub-stat">
+<div class="rapid-pub-number">{{ total_papers }}</div>
+<div class="rapid-pub-label">Peer-Reviewed Publications</div>
+</div>
+
+<div class="rapid-pub-stat">
+<div class="rapid-pub-number">{{ journals.size }}</div>
+<div class="rapid-pub-label">Journal Articles</div>
+</div>
+
+<div class="rapid-pub-stat">
+<div class="rapid-pub-number">{{ patents.size }}</div>
+<div class="rapid-pub-label">Patent Applications</div>
+</div>
+
+<div class="rapid-pub-stat">
+<div class="rapid-pub-number">12</div>
+<div class="rapid-pub-label">Poster Presentations</div>
+</div>
+
+</div>
+
+<!-- CATEGORY NAVIGATION -->
+
+<div class="rapid-pub-navigation">
+<a href="#journal-articles">Journal Articles</a>
+<a href="#conference-papers">Conference Papers</a>
+<a href="#patents">Patents &amp; Intellectual Property</a>
+</div>
+
+<!-- JOURNAL ARTICLES -->
+
+<section class="rapid-pub-section" id="journal-articles">
+
+<h2>Journal Articles ({{ journals.size }})</h2>
+
+{% for entry in journals %}
+{% assign paper = entry | strip | split: '|' %}
+
+<div class="rapid-pub-item">
+
+<div class="rapid-pub-year">{{ paper[0] }}</div>
+
+<div class="rapid-pub-content">
+
+<div class="rapid-pub-title">
+{{ paper[1] | escape }}
+</div>
+
+<div class="rapid-pub-authors">
+{{ paper[2] | escape | replace: 'Taher Deemyad', '<strong>Taher Deemyad</strong>' }}
+</div>
+
+<div class="rapid-pub-venue">
+{{ paper[3] | escape }}
+</div>
+
+<div class="rapid-pub-links">
+
+{% if paper[4] and paper[4] != "" %}
+<a href="{{ paper[4] }}" target="_blank" rel="noopener noreferrer">
+<i class="fas fa-external-link-alt"></i> DOI / Publisher
+</a>
+{% endif %}
+
+<a href="https://scholar.google.com/scholar?q={{ paper[1] | url_encode }}" target="_blank" rel="noopener noreferrer">
+<i class="fas fa-search"></i> Google Scholar
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</section>
+
+<!-- CONFERENCE PAPERS -->
+
+<section class="rapid-pub-section" id="conference-papers">
+
+<h2>Conference Papers ({{ conferences.size }})</h2>
+
+{% for entry in conferences %}
+{% assign paper = entry | strip | split: '|' %}
+
+<div class="rapid-pub-item">
+
+<div class="rapid-pub-year">{{ paper[0] }}</div>
+
+<div class="rapid-pub-content">
+
+<div class="rapid-pub-title">
+{{ paper[1] | escape }}
+</div>
+
+<div class="rapid-pub-authors">
+{{ paper[2] | escape | replace: 'Taher Deemyad', '<strong>Taher Deemyad</strong>' }}
+</div>
+
+<div class="rapid-pub-venue">
+{{ paper[3] | escape }}
+</div>
+
+<div class="rapid-pub-links">
+
+{% if paper[4] and paper[4] != "" %}
+<a href="{{ paper[4] }}" target="_blank" rel="noopener noreferrer">
+<i class="fas fa-external-link-alt"></i> DOI / Publisher
+</a>
+{% endif %}
+
+<a href="https://scholar.google.com/scholar?q={{ paper[1] | url_encode }}" target="_blank" rel="noopener noreferrer">
+<i class="fas fa-search"></i> Google Scholar
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</section>
+
+<!-- PATENTS AND INTELLECTUAL PROPERTY -->
+
+<section class="rapid-pub-section" id="patents">
+
+<h2>Patents &amp; Intellectual Property ({{ patents.size }})</h2>
+
+{% for entry in patents %}
+{% assign patent = entry | strip | split: '|' %}
+
+<div class="rapid-pub-item">
+
+<div class="rapid-pub-year">{{ patent[0] }}</div>
+
+<div class="rapid-pub-content">
+
+<div class="rapid-pub-title">
+{{ patent[1] | escape }}
+</div>
+
+<div class="rapid-pub-authors">
+{{ patent[2] | escape | replace: 'Taher Deemyad', '<strong>Taher Deemyad</strong>' }}
+</div>
+
+<div class="rapid-pub-venue">
+{{ patent[3] | escape }}
+</div>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</section>
+
+</div>
