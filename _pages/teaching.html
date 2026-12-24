@@ -203,7 +203,7 @@ classes: wide
   margin-bottom: 22px;
 }
 
-/* THREE-COLUMN VIDEO GALLERY */
+/* THREE-COLUMN GALLERY */
 
 .rapid-project-grid {
   display: grid;
@@ -212,7 +212,7 @@ classes: wide
   margin: 15px 0 10px;
 }
 
-/* TWO-COLUMN VIDEO GALLERY */
+/* TWO-COLUMN GALLERY */
 
 .rapid-project-grid-two {
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -257,6 +257,18 @@ classes: wide
   text-align: center;
   line-height: 1.5;
   margin-top: 12px;
+}
+
+/* OPTIONAL VIDEO DOWNLOAD LINK */
+
+.rapid-project-download {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.rapid-project-download a {
+  color: #16849b;
 }
 
 /* PLANNED COURSES */
@@ -563,9 +575,11 @@ Course Syllabus
 </div>
 
 
-<!-- MECHATRONICS STUDENT PROJECTS -->
+<!-- ==================================================
+     MECHATRONICS STUDENT PROJECTS
+     ================================================== -->
 
-{% assign mechatronics_projects = "hospital-mobility|Autonomous Hospital Mobility Assistant;pick-and-place|Automated Pick-and-Place System" | split: ";" %}
+{% assign mechatronics_projects = "hospital-mobility.mov|Autonomous Hospital Mobility Assistant;pick-and-place.mp4|Automated Pick-and-Place System" | split: ";" %}
 
 {% assign mechatronics_count = 0 %}
 
@@ -575,7 +589,7 @@ Course Syllabus
 
 {% assign item = project | split: "|" %}
 
-{% assign video_path = "/videos/teaching/mechatronics/" | append: item[0] | append: ".mp4" %}
+{% assign video_path = "/videos/teaching/mechatronics/" | append: item[0] %}
 
 {% assign video_file = site.static_files | where: "path", video_path | first %}
 
@@ -587,11 +601,12 @@ Course Syllabus
 
 <div class="rapid-project-media">
 
-<video controls preload="metadata" playsinline
-aria-label="{{ item[1] | escape }}">
-
-<source src="{{ video_path | relative_url }}"
-type="video/mp4">
+<video
+controls
+preload="metadata"
+playsinline
+aria-label="{{ item[1] | escape }}"
+src="{{ video_path | relative_url }}">
 
 Your browser does not support video playback.
 
@@ -601,6 +616,14 @@ Your browser does not support video playback.
 
 <div class="rapid-project-title">
 {{ item[1] }}
+</div>
+
+<div class="rapid-project-download">
+
+<a href="{{ video_path | relative_url }}" download>
+Download Video
+</a>
+
 </div>
 
 </div>
@@ -854,9 +877,11 @@ Course Overview
 </div>
 
 
-<!-- MACHINERY STUDENT PROJECTS -->
+<!-- ==================================================
+     MACHINERY STUDENT PROJECTS
+     ================================================== -->
 
-{% assign machinery_projects = "cam-design|Cam and Follower Mechanism Design;aircraft-landing-gear|Aircraft Landing Gear Mechanism;wheelchair-footrest|Adaptive Wheelchair Footrest Mechanism" | split: ";" %}
+{% assign machinery_projects = "cam-design.mp4|Cam and Follower Mechanism Design;aircraft-landing-gear.mov|Aircraft Landing Gear Mechanism;wheelchair-footrest.mov|Adaptive Wheelchair Footrest Mechanism" | split: ";" %}
 
 {% assign machinery_count = 0 %}
 
@@ -866,7 +891,7 @@ Course Overview
 
 {% assign item = project | split: "|" %}
 
-{% assign video_path = "/videos/teaching/machinery/" | append: item[0] | append: ".mp4" %}
+{% assign video_path = "/videos/teaching/machinery/" | append: item[0] %}
 
 {% assign video_file = site.static_files | where: "path", video_path | first %}
 
@@ -878,11 +903,12 @@ Course Overview
 
 <div class="rapid-project-media">
 
-<video controls preload="metadata" playsinline
-aria-label="{{ item[1] | escape }}">
-
-<source src="{{ video_path | relative_url }}"
-type="video/mp4">
+<video
+controls
+preload="metadata"
+playsinline
+aria-label="{{ item[1] | escape }}"
+src="{{ video_path | relative_url }}">
 
 Your browser does not support video playback.
 
@@ -892,6 +918,14 @@ Your browser does not support video playback.
 
 <div class="rapid-project-title">
 {{ item[1] }}
+</div>
+
+<div class="rapid-project-download">
+
+<a href="{{ video_path | relative_url }}" download>
+Download Video
+</a>
+
 </div>
 
 </div>
