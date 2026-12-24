@@ -1,115 +1,112 @@
-
 {% include base_path %}
 
+<header class="rapid-header">
+
+    <div class="rapid-brand">
+        <a href="{{ base_path }}/" class="rapid-title">
+            RAPID Lab
+        </a>
+
+        <div class="rapid-subtitle">
+            Robotics, Autonomy, Perception, and Intelligent Design
+        </div>
+
+        <div class="rapid-university">
+            South Dakota Mines
+        </div>
+    </div>
+
+    <nav class="rapid-navigation" aria-label="Main navigation">
+        {% for link in site.data.navigation.main %}
+            {% if link.url contains 'http' %}
+                {% assign domain = '' %}
+            {% else %}
+                {% assign domain = base_path %}
+            {% endif %}
+
+            <a href="{{ domain }}{{ link.url }}"
+               {% if page.url == link.url %}class="active" aria-current="page"{% endif %}>
+                {{ link.title }}
+            </a>
+        {% endfor %}
+    </nav>
+
+</header>
+
 <style>
-  .rapid-header {
-    background-color: #233444;
-    color: #ffffff;
-    width: 100%;
-    padding: 25px 0 0;
-    font-family: Arial, sans-serif;
-  }
 
-  .rapid-header-inner {
-    max-width: 1400px;
-    margin: 0 auto;
-    padding: 0 30px;
-  }
-
-  .rapid-title {
-    font-size: 30px;
-    font-weight: 700;
-    margin-bottom: 15px;
-  }
-
-  .rapid-title a {
-    color: #ffffff;
-    text-decoration: none;
-  }
-
-  .rapid-subtitle {
-    font-size: 17px;
-    line-height: 1.6;
-    color: #e4eaf0;
-  }
-
-  .rapid-divider {
-    border: 0;
-    border-top: 1px solid #657585;
-    margin: 25px 0 0;
-  }
-
-  .rapid-navigation {
+.rapid-header {
+    background-color: #213241;
+    color: white;
     display: flex;
+    align-items: center;
+    justify-content: space-between;
     flex-wrap: wrap;
-    gap: 10px 24px;
-    padding: 20px 0;
-  }
+    gap: 25px;
+    padding: 22px 35px;
+    width: 100%;
+    box-sizing: border-box;
+}
 
-  .rapid-navigation a {
-    color: #ffffff;
+.rapid-brand {
+    text-align: left;
+}
+
+.rapid-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: white !important;
+    text-decoration: none !important;
+    line-height: 1.2;
+}
+
+.rapid-subtitle {
+    font-size: 14px;
+    margin-top: 8px;
+    color: #e4eaf0;
+}
+
+.rapid-university {
+    font-size: 14px;
+    margin-top: 3px;
+    color: #e4eaf0;
+}
+
+.rapid-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.rapid-navigation a {
+    color: white !important;
     font-size: 16px;
-    font-weight: 600;
-    text-decoration: none;
-  }
+    font-weight: 500;
+    text-decoration: none !important;
+}
 
-  .rapid-navigation a:hover,
-  .rapid-navigation a.active {
-    color: #b7d5ed;
-  }
+.rapid-navigation a:hover,
+.rapid-navigation a.active {
+    color: #9ed4ff !important;
+}
 
-  @media (max-width: 768px) {
-    .rapid-header-inner {
-      padding: 0 20px;
-    }
-
-    .rapid-title {
-      font-size: 26px;
-    }
-
-    .rapid-subtitle {
-      font-size: 15px;
+@media (max-width: 1000px) {
+    .rapid-header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
     }
 
     .rapid-navigation {
-      gap: 15px;
+        justify-content: flex-start;
+        gap: 18px;
     }
 
-    .rapid-navigation a {
-      font-size: 14px;
+    .rapid-title {
+        font-size: 30px;
     }
-  }
+}
+
 </style>
-
-<header class="rapid-header">
-  <div class="rapid-header-inner">
-
-    <div class="rapid-title">
-      <a href="{{ base_path }}/">RAPID Lab</a>
-    </div>
-
-    <div class="rapid-subtitle">
-      Robotics, Autonomy, Perception, and Intelligent Design
-      <br>
-      South Dakota Mines
-    </div>
-
-    <hr class="rapid-divider">
-
-    <nav class="rapid-navigation" aria-label="Main navigation">
-      {% for link in site.data.navigation.main %}
-        {% if link.url contains 'http' %}
-          {% assign domain = '' %}
-        {% else %}
-          {% assign domain = base_path %}
-        {% endif %}
-
-        <a href="{{ domain }}{{ link.url }}"
-           class="{% if page.url == link.url %}active{% endif %}">
-          {{ link.title }}
-        </a>
-      {% endfor %}
-    </nav>
-
-  </div>
-</header>
