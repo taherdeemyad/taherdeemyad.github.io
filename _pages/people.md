@@ -30,8 +30,9 @@ classes: wide
 .rapid-faculty-links {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  align-self: stretch;
+  justify-content: flex-start;
+  align-self: start;
+  gap: 55px;
   border-right: 1px solid #d5d5d5;
   padding-right: 20px;
   font-size: 17px;
