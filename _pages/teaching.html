@@ -8,63 +8,65 @@ classes: wide
 
 <style>
 
-/* MAIN TEACHING PAGE */
+/* ==================================================
+   RAPID LAB — TEACHING PAGE
+   ================================================== */
 
 .rapid-teaching {
   max-width: 1500px;
   margin: 0 auto 60px;
   padding: 0 20px;
-  color: #444;
+  color: #333;
 }
 
 .rapid-teaching a {
-  color: #16849b !important;
+  color: #16849b;
   text-decoration: none;
 }
 
 .rapid-teaching a:hover {
-  color: #17324d !important;
+  color: #17324d;
   text-decoration: underline;
 }
 
-/* MAIN HEADING */
+/* PAGE HEADER */
 
-.rapid-teaching-heading {
-  text-align: center;
-  color: #17324d;
+.rapid-teaching-title {
   font-size: 36px;
-  margin: 20px 0 15px;
+  font-weight: 700;
+  color: #17324d;
+  text-align: center;
+  margin: 10px 0 20px;
 }
 
 .rapid-teaching .rapid-teaching-intro {
   width: 100%;
   max-width: none;
-  text-align: center;
   font-size: 17px;
-  color: #555;
-  line-height: 1.7;
-  margin: 0 auto 40px;
+  line-height: 1.8;
+  text-align: center;
+  margin: 0 auto 35px;
 }
 
 /* PAGE NAVIGATION */
 
-.rapid-teaching-navigation {
+.rapid-teaching-nav {
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 15px 45px;
   padding: 20px 0;
-  margin: 30px 0 45px;
+  margin-bottom: 40px;
   border-top: 1px solid #dce3e9;
   border-bottom: 1px solid #dce3e9;
 }
 
-.rapid-teaching-navigation a {
-  font-size: 17px;
+.rapid-teaching-nav a {
+  font-size: 16px;
   font-weight: 600;
 }
 
-/* UNIVERSITY SECTIONS */
+/* MAIN SECTIONS */
 
 .rapid-teaching-section {
   margin: 45px 0;
@@ -72,20 +74,22 @@ classes: wide
 }
 
 .rapid-teaching-section h2 {
-  font-size: 28px;
   color: #17324d;
-  font-weight: 600;
-  margin: 0 0 5px;
+  font-size: 28px;
+  font-weight: 700;
+  border: none;
+  padding: 0;
+  margin: 0 0 10px;
 }
 
 .rapid-teaching-period {
   color: #16849b;
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 600;
   margin-bottom: 25px;
 }
 
-/* INDIVIDUAL COURSE */
+/* COURSE LAYOUT */
 
 .rapid-course {
   display: grid;
@@ -96,8 +100,8 @@ classes: wide
 }
 
 .rapid-course-icon {
-  color: #16849b;
   font-size: 38px;
+  color: #16849b;
   text-align: center;
   padding-top: 5px;
 }
@@ -107,46 +111,43 @@ classes: wide
 }
 
 .rapid-course-content h3 {
-  font-size: 23px;
   color: #17324d;
+  font-size: 23px;
   font-weight: 700;
   margin: 0 0 8px;
-  line-height: 1.4;
 }
 
 .rapid-course-meta {
   color: #16849b;
   font-size: 16px;
   font-weight: 600;
-  margin-bottom: 15px;
+  margin-bottom: 18px;
 }
 
 .rapid-course-content p {
   font-size: 16px;
   line-height: 1.8;
   margin: 0 0 15px;
-  max-width: none;
 }
 
 .rapid-course-content h4 {
   color: #17324d;
   font-size: 17px;
-  font-weight: 600;
+  font-weight: 700;
   margin: 20px 0 12px;
 }
 
-/* COURSE TOPICS */
+/* KEY TOPICS */
 
 .rapid-course-topics {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 35px;
-  row-gap: 8px;
+  gap: 8px 35px;
   max-width: 1100px;
-  margin-bottom: 20px;
+  margin: 10px 0 25px;
 }
 
-.rapid-course-topic {
+.rapid-topic {
   display: flex;
   align-items: flex-start;
   gap: 10px;
@@ -154,11 +155,10 @@ classes: wide
   line-height: 1.6;
 }
 
-.rapid-course-topic i {
+.rapid-topic i {
   color: #16849b;
+  margin-top: 5px;
   font-size: 14px;
-  padding-top: 5px;
-  flex-shrink: 0;
 }
 
 /* COURSE RESOURCES */
@@ -177,17 +177,89 @@ classes: wide
 
 .rapid-course-resources i {
   margin-right: 7px;
-  font-size: 17px;
+}
+
+/* ==================================================
+   SELECTED STUDENT PROJECTS
+   ================================================== */
+
+.rapid-project-section {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid #e2e7eb;
+}
+
+.rapid-course-content .rapid-project-heading {
+  color: #17324d;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.rapid-course-content .rapid-project-intro {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+/* THREE-COLUMN VIDEO GALLERY */
+
+.rapid-project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin: 15px 0 10px;
+}
+
+/* TWO-COLUMN VIDEO GALLERY */
+
+.rapid-project-grid-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 950px;
+}
+
+.rapid-project-item {
+  min-width: 0;
+}
+
+.rapid-project-media {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border: 1px solid #dce3e9;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.rapid-project-media video,
+.rapid-project-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.rapid-project-media video {
+  background: #000;
+}
+
+.rapid-project-media a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rapid-project-title {
+  color: #17324d;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 12px;
 }
 
 /* PLANNED COURSES */
-
-.rapid-planned-heading {
-  color: #17324d;
-  font-size: 22px;
-  font-weight: 600;
-  margin: 35px 0 15px;
-}
 
 .rapid-planned-course {
   display: grid;
@@ -195,21 +267,19 @@ classes: wide
   gap: 25px;
   padding: 25px 0;
   border-top: 1px solid #dce3e9;
-  border-bottom: 1px solid #dce3e9;
 }
 
 .rapid-planned-label {
-  color: #666;
+  color: #777;
   font-size: 15px;
   font-style: italic;
-  margin-top: 10px;
 }
 
 /* PREVIOUS TEACHING EXPERIENCE */
 
 .rapid-previous-heading {
-  font-size: 19px;
   color: #17324d;
+  font-size: 20px;
   font-weight: 600;
   margin: 30px 0 15px;
 }
@@ -229,15 +299,13 @@ classes: wide
   font-weight: 600;
   text-align: left;
   padding: 13px 18px;
-  border: none;
   border-bottom: 2px solid #dce3e9;
 }
 
 .rapid-teaching-table td {
   padding: 13px 18px;
-  border: none;
-  border-bottom: 1px solid #e6e9ec;
-  line-height: 1.6;
+  border-bottom: 1px solid #e2e7eb;
+  vertical-align: middle;
 }
 
 .rapid-teaching-table th:first-child {
@@ -249,22 +317,35 @@ classes: wide
   font-weight: 600;
 }
 
-/* RESPONSIVE LAYOUT */
+.rapid-teaching-table tr:hover td {
+  background: #f8fafb;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 1000px) {
+
+  .rapid-project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+}
 
 @media screen and (max-width: 900px) {
 
   .rapid-course,
   .rapid-planned-course {
     grid-template-columns: 45px minmax(0, 1fr);
-    gap: 20px;
+    gap: 15px;
   }
 
   .rapid-course-icon {
     font-size: 30px;
   }
 
-  .rapid-course-topics {
-    column-gap: 20px;
+  .rapid-teaching-nav {
+    gap: 15px 25px;
   }
 
 }
@@ -272,29 +353,25 @@ classes: wide
 @media screen and (max-width: 650px) {
 
   .rapid-teaching {
-    padding: 0 5px;
+    padding: 0 10px;
   }
 
-  .rapid-teaching-heading {
-    font-size: 30px;
-  }
-
-  .rapid-teaching .rapid-teaching-intro {
-    font-size: 15px;
+  .rapid-teaching-title {
+    font-size: 28px;
   }
 
   .rapid-teaching-section h2 {
-    font-size: 24px;
+    font-size: 23px;
   }
 
   .rapid-course,
   .rapid-planned-course {
     grid-template-columns: 30px minmax(0, 1fr);
-    gap: 15px;
+    gap: 12px;
   }
 
   .rapid-course-icon {
-    font-size: 25px;
+    font-size: 23px;
   }
 
   .rapid-course-content h3 {
@@ -305,13 +382,22 @@ classes: wide
     font-size: 14px;
   }
 
-  .rapid-course-content p,
-  .rapid-course-topic {
+  .rapid-course-topics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rapid-project-grid,
+  .rapid-project-grid-two {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .rapid-project-title {
     font-size: 15px;
   }
 
-  .rapid-course-topics {
-    grid-template-columns: 1fr;
+  .rapid-course-content .rapid-project-heading {
+    font-size: 19px;
   }
 
   .rapid-teaching-table {
@@ -320,34 +406,38 @@ classes: wide
 
   .rapid-teaching-table th,
   .rapid-teaching-table td {
-    padding: 10px;
-    overflow-wrap: anywhere;
+    padding: 10px 8px;
   }
 
   .rapid-teaching-table th:first-child {
-    width: 36%;
+    width: 35%;
   }
 
 }
 
 </style>
 
-<!-- MAIN TEACHING PAGE -->
 
-<div class="rapid-teaching" markdown="0">
+<div class="rapid-teaching">
 
-<h1 class="rapid-teaching-heading">
+<!-- ==================================================
+     PAGE HEADER
+     ================================================== -->
+
+<h1 class="rapid-teaching-title">
 Teaching &amp; Education
 </h1>
 
 <p class="rapid-teaching-intro">
-Bridging engineering theory and practice through analytical modeling,
-computational design, hands-on experimentation, and project-based learning.
+Bridging engineering theory and practice through analytical
+modeling, computational design, hands-on experimentation,
+and project-based learning.
 </p>
+
 
 <!-- PAGE NAVIGATION -->
 
-<div class="rapid-teaching-navigation">
+<nav class="rapid-teaching-nav">
 
 <a href="#south-dakota-mines">
 South Dakota Mines
@@ -357,13 +447,16 @@ South Dakota Mines
 Planned Courses
 </a>
 
-<a href="#idaho-state-university">
+<a href="#previous-teaching">
 Previous Teaching Experience
 </a>
 
-</div>
+</nav>
 
-<!-- SOUTH DAKOTA MINES -->
+
+<!-- ==================================================
+     SOUTH DAKOTA MINES
+     ================================================== -->
 
 <section class="rapid-teaching-section" id="south-dakota-mines">
 
@@ -373,7 +466,10 @@ Previous Teaching Experience
 2025 – Present
 </div>
 
-<!-- COURSE 1: MECHATRONICS -->
+
+<!-- ==================================================
+     COURSE 1: MECHATRONICS
+     ================================================== -->
 
 <div class="rapid-course">
 
@@ -391,55 +487,53 @@ ME/EE/CENG 351/L | Undergraduate | 4 Credits
 
 <p>
 An interdisciplinary course integrating mechanical,
-electrical, computer, and control engineering through
-analytical instruction, laboratory experimentation,
-and team-based system development. Students apply
-engineering principles to the design, implementation,
-and evaluation of integrated mechatronic systems.
+electrical, computer, and control engineering principles
+through analytical instruction, laboratory experimentation,
+and team-based system development.
 </p>
 
 <h4>Key Topics</h4>
 
 <div class="rapid-course-topics">
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Mechanical and electromechanical systems
+<span>Mechanical and electromechanical systems</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Sensors and actuators
+<span>Sensors and actuators</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Electronic circuits
+<span>Electronic circuits</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Digital logic
+<span>Digital logic</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Microcontroller programming
+<span>Microcontroller programming</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Measurement and signal processing
+<span>Measurement and signal processing</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Feedback control systems
+<span>Feedback control systems</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Autonomous systems and integration
+<span>Autonomous systems and system integration</span>
 </div>
 
 </div>
@@ -452,8 +546,8 @@ and physical prototyping.
 
 <p>
 <strong>Teaching Format:</strong>
-Lectures, laboratory sessions, hands-on experimentation,
-and semester-long team design projects.
+Lectures, laboratory sessions, and semester-long
+team-based engineering design projects.
 </p>
 
 <div class="rapid-course-resources">
@@ -468,11 +562,87 @@ Course Syllabus
 
 </div>
 
+
+<!-- MECHATRONICS STUDENT PROJECTS -->
+
+{% assign mechatronics_projects = "hospital-mobility|Autonomous Hospital Mobility Assistant;pick-and-place|Automated Pick-and-Place System" | split: ";" %}
+
+{% assign mechatronics_count = 0 %}
+
+{% capture mechatronics_gallery %}
+
+{% for project in mechatronics_projects %}
+
+{% assign item = project | split: "|" %}
+
+{% assign video_path = "/videos/teaching/mechatronics/" | append: item[0] | append: ".mp4" %}
+
+{% assign video_file = site.static_files | where: "path", video_path | first %}
+
+{% if video_file %}
+
+{% assign mechatronics_count = mechatronics_count | plus: 1 %}
+
+<div class="rapid-project-item">
+
+<div class="rapid-project-media">
+
+<video controls preload="metadata" playsinline
+aria-label="{{ item[1] | escape }}">
+
+<source src="{{ video_path | relative_url }}"
+type="video/mp4">
+
+Your browser does not support video playback.
+
+</video>
+
+</div>
+
+<div class="rapid-project-title">
+{{ item[1] }}
 </div>
 
 </div>
 
-<!-- COURSE 2: FUNDAMENTALS OF ROBOTICS -->
+{% endif %}
+
+{% endfor %}
+
+{% endcapture %}
+
+
+{% if mechatronics_count > 0 %}
+
+<section class="rapid-project-section">
+
+<h4 class="rapid-project-heading">
+Selected Student Projects
+</h4>
+
+<p class="rapid-project-intro">
+Selected demonstrations of student-designed mechatronic
+systems developed through hands-on, project-based learning.
+</p>
+
+<div class="rapid-project-grid rapid-project-grid-two">
+
+{{ mechatronics_gallery }}
+
+</div>
+
+</section>
+
+{% endif %}
+
+</div>
+
+</div>
+
+
+<!-- ==================================================
+     COURSE 2: FUNDAMENTALS OF ROBOTICS
+     ================================================== -->
 
 <div class="rapid-course">
 
@@ -491,53 +661,52 @@ ME 492/592 | Undergraduate &amp; Graduate | 3 Credits
 <p>
 An introduction to the mathematical, geometric, and
 mechanical foundations of robotic systems, emphasizing
-the modeling, analysis, simulation, and design of robotic
-manipulators. Students develop analytical and computational
-skills for solving fundamental robotics problems.
+analytical modeling, computational simulation, motion
+analysis, and robotic system design.
 </p>
 
 <h4>Key Topics</h4>
 
 <div class="rapid-course-topics">
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Spatial transformations
+<span>Spatial transformations</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Forward kinematics
+<span>Forward kinematics</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Inverse kinematics
+<span>Inverse kinematics</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Differential kinematics
+<span>Differential kinematics</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Jacobians and singularities
+<span>Jacobians and singularities</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Manipulator dynamics
+<span>Manipulator dynamics</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Trajectory planning
+<span>Trajectory planning</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Workspace analysis
+<span>Workspace analysis</span>
 </div>
 
 </div>
@@ -549,8 +718,8 @@ MATLAB, robotics simulation, and computer-aided design.
 
 <p>
 <strong>Teaching Format:</strong>
-Lectures, analytical and computational assignments,
-simulation exercises, and robotic system design projects.
+Lectures, computational assignments, simulation,
+and robotic system design.
 </p>
 
 <div class="rapid-course-resources">
@@ -573,11 +742,16 @@ Course Overview
 
 </div>
 
-</div>
+<!-- FUTURE ROBOTICS STUDENT PROJECTS -->
 
 </div>
 
-<!-- COURSE 3: KINEMATICS AND DYNAMICS -->
+</div>
+
+
+<!-- ==================================================
+     COURSE 3: KINEMATICS AND DYNAMICS OF MACHINERY
+     ================================================== -->
 
 <div class="rapid-course">
 
@@ -594,62 +768,62 @@ ME 492/592 | Undergraduate &amp; Graduate | 3 Credits
 </div>
 
 <p>
-Analytical and computational design of mechanical systems,
-emphasizing motion and force transmission, mechanism
-analysis and synthesis, and practical engineering
-applications. Students integrate theoretical principles
-with computational modeling and mechanical system design.
+An analytical and computational study of mechanical
+systems, emphasizing mechanism analysis and synthesis,
+motion and force transmission, and the design of
+functional engineering mechanisms.
 </p>
 
 <h4>Key Topics</h4>
 
 <div class="rapid-course-topics">
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Mechanism mobility and classification
+<span>Mechanism mobility and classification</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Linkage analysis
+<span>Linkage analysis</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Position, velocity, and acceleration analysis
+<span>Position, velocity, and acceleration analysis</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Kinematic synthesis
+<span>Kinematic synthesis</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Cam-follower systems
+<span>Cam and follower systems</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Gears and gear trains
+<span>Gears and gear trains</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Dynamic force analysis
+<span>Dynamic force analysis</span>
 </div>
 
-<div class="rapid-course-topic">
+<div class="rapid-topic">
 <i class="fas fa-check"></i>
-Balancing of machinery
+<span>Balancing of machinery</span>
 </div>
 
 </div>
 
 <p>
 <strong>Engineering Tools:</strong>
-MATLAB, Maple, GIM, and CAD-based motion analysis.
+MATLAB, Maple, GIM, computer-aided design,
+and motion analysis.
 </p>
 
 <p>
@@ -679,15 +853,94 @@ Course Overview
 
 </div>
 
+
+<!-- MACHINERY STUDENT PROJECTS -->
+
+{% assign machinery_projects = "cam-design|Cam and Follower Mechanism Design;aircraft-landing-gear|Aircraft Landing Gear Mechanism;wheelchair-footrest|Adaptive Wheelchair Footrest Mechanism" | split: ";" %}
+
+{% assign machinery_count = 0 %}
+
+{% capture machinery_gallery %}
+
+{% for project in machinery_projects %}
+
+{% assign item = project | split: "|" %}
+
+{% assign video_path = "/videos/teaching/machinery/" | append: item[0] | append: ".mp4" %}
+
+{% assign video_file = site.static_files | where: "path", video_path | first %}
+
+{% if video_file %}
+
+{% assign machinery_count = machinery_count | plus: 1 %}
+
+<div class="rapid-project-item">
+
+<div class="rapid-project-media">
+
+<video controls preload="metadata" playsinline
+aria-label="{{ item[1] | escape }}">
+
+<source src="{{ video_path | relative_url }}"
+type="video/mp4">
+
+Your browser does not support video playback.
+
+</video>
+
+</div>
+
+<div class="rapid-project-title">
+{{ item[1] }}
 </div>
 
 </div>
 
-<!-- PLANNED COURSES -->
+{% endif %}
 
-<h3 class="rapid-planned-heading" id="planned-courses">
-Planned Courses
-</h3>
+{% endfor %}
+
+{% endcapture %}
+
+
+{% if machinery_count > 0 %}
+
+<section class="rapid-project-section">
+
+<h4 class="rapid-project-heading">
+Selected Student Projects
+</h4>
+
+<p class="rapid-project-intro">
+Selected student projects demonstrating mechanism synthesis,
+computational modeling, engineering design,
+and prototype development.
+</p>
+
+<div class="rapid-project-grid">
+
+{{ machinery_gallery }}
+
+</div>
+
+</section>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ==================================================
+     PLANNED COURSES
+     ================================================== -->
+
+<section class="rapid-teaching-section" id="planned-courses">
+
+<h2>Planned Courses</h2>
 
 <div class="rapid-planned-course">
 
@@ -710,7 +963,7 @@ complex mechanisms and robotic systems.
 </p>
 
 <div class="rapid-planned-label">
-Planned future offering. Course details to be announced.
+Planned future offering.
 </div>
 
 </div>
@@ -719,15 +972,19 @@ Planned future offering. Course details to be announced.
 
 </section>
 
-<!-- PREVIOUS TEACHING EXPERIENCE -->
 
-<section class="rapid-teaching-section" id="idaho-state-university">
+<!-- ==================================================
+     PREVIOUS TEACHING EXPERIENCE
+     ================================================== -->
+
+<section class="rapid-teaching-section" id="previous-teaching">
 
 <h2>Previous Teaching Experience</h2>
 
 <div class="rapid-teaching-period">
 Idaho State University | 2021 – 2025
 </div>
+
 
 <!-- UNDERGRADUATE COURSES -->
 
@@ -738,10 +995,12 @@ Undergraduate Courses
 <table class="rapid-teaching-table">
 
 <thead>
+
 <tr>
 <th>Course Number</th>
 <th>Course Title</th>
 </tr>
+
 </thead>
 
 <tbody>
@@ -775,6 +1034,7 @@ Undergraduate Courses
 
 </table>
 
+
 <!-- UNDERGRADUATE AND GRADUATE COURSES -->
 
 <h3 class="rapid-previous-heading">
@@ -784,10 +1044,12 @@ Undergraduate &amp; Graduate Courses
 <table class="rapid-teaching-table">
 
 <thead>
+
 <tr>
 <th>Course Number</th>
 <th>Course Title</th>
 </tr>
+
 </thead>
 
 <tbody>
@@ -811,6 +1073,7 @@ Undergraduate &amp; Graduate Courses
 
 </table>
 
+
 <!-- GRADUATE COURSES -->
 
 <h3 class="rapid-previous-heading">
@@ -820,10 +1083,12 @@ Graduate Courses
 <table class="rapid-teaching-table">
 
 <thead>
+
 <tr>
 <th>Course Number</th>
 <th>Course Title</th>
 </tr>
+
 </thead>
 
 <tbody>
@@ -844,12 +1109,12 @@ Graduate Courses
 
 </section>
 
-<!-- FUTURE STUDENT PROJECT SECTION -->
 
 <!-- FUTURE TEACHING PHILOSOPHY SECTION -->
 
 <!-- FUTURE MENTORSHIP AND ADVISING SECTION -->
 
 <!-- FUTURE EDUCATIONAL OUTREACH SECTION -->
+
 
 </div>
