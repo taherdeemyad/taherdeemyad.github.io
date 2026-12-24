@@ -1,0 +1,542 @@
+---
+layout: single
+title: ""
+permalink: /contact/
+author_profile: false
+classes: wide
+---
+
+<style>
+
+/* MAIN CONTACT PAGE */
+
+.rapid-contact {
+  max-width: 1500px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+  color: #444;
+}
+
+.rapid-contact a {
+  color: #16849b !important;
+  text-decoration: none;
+}
+
+.rapid-contact a:hover {
+  color: #17324d !important;
+  text-decoration: underline;
+}
+
+/* MAIN HEADING */
+
+.rapid-contact-heading {
+  text-align: center;
+  color: #17324d;
+  font-size: 36px;
+  margin: 20px 0 15px;
+}
+
+.rapid-contact-intro {
+  text-align: center;
+  font-size: 17px;
+  color: #555;
+  max-width: 950px;
+  margin: 0 auto 45px;
+  line-height: 1.7;
+}
+
+/* SECTION HEADINGS */
+
+.rapid-contact-section {
+  margin: 40px 0;
+  padding-top: 30px;
+  border-top: 1px solid #dce3e9;
+}
+
+.rapid-contact-section h2 {
+  color: #17324d;
+  font-size: 27px;
+  font-weight: 600;
+  margin: 0 0 30px;
+}
+
+/* CONTACT INFORMATION AND CAMPUS PHOTO */
+
+.rapid-contact-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.rapid-contact-info h2 {
+  color: #17324d;
+  font-size: 27px;
+  margin: 0 0 25px;
+}
+
+.rapid-contact-name {
+  color: #17324d;
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.rapid-contact-position {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.rapid-contact-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.rapid-contact-detail i {
+  color: #16849b;
+  font-size: 22px;
+  width: 26px;
+  text-align: center;
+  padding-top: 3px;
+  flex-shrink: 0;
+}
+
+.rapid-contact-detail strong {
+  color: #17324d;
+  font-weight: 600;
+}
+
+.rapid-contact-detail a {
+  font-weight: 500;
+}
+
+/* CAMPUS PHOTOGRAPH */
+
+.rapid-campus-photo {
+  width: 100%;
+}
+
+.rapid-campus-photo img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+.rapid-campus-caption {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* RESEARCH AND OPPORTUNITY SECTIONS */
+
+.rapid-opportunity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 60px;
+  row-gap: 35px;
+}
+
+.rapid-opportunity {
+  padding: 5px 0 10px;
+}
+
+.rapid-opportunity-icon {
+  color: #16849b;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.rapid-opportunity h3 {
+  color: #17324d;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 15px;
+  line-height: 1.5;
+}
+
+.rapid-opportunity p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #444;
+  margin: 0 0 12px;
+}
+
+.rapid-opportunity p:last-child {
+  margin-bottom: 0;
+}
+
+/* MAP */
+
+.rapid-map-container {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #dce3e9;
+  border-radius: 4px;
+}
+
+.rapid-map-container iframe {
+  display: block;
+  width: 100%;
+  height: 400px;
+  border: 0;
+}
+
+.rapid-map-link {
+  text-align: right;
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+.rapid-map-link i {
+  margin-right: 5px;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media screen and (max-width: 900px) {
+
+  .rapid-contact-main {
+    gap: 30px;
+  }
+
+  .rapid-opportunity-grid {
+    column-gap: 35px;
+  }
+
+  .rapid-campus-photo img {
+    height: 300px;
+  }
+
+}
+
+@media screen and (max-width: 650px) {
+
+  .rapid-contact {
+    padding: 0 5px;
+  }
+
+  .rapid-contact-heading {
+    font-size: 30px;
+  }
+
+  .rapid-contact-intro {
+    font-size: 15px;
+    margin-bottom: 30px;
+  }
+
+  .rapid-contact-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .rapid-opportunity-grid {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+  }
+
+  .rapid-contact-section h2,
+  .rapid-contact-info h2 {
+    font-size: 24px;
+  }
+
+  .rapid-opportunity h3 {
+    font-size: 18px;
+  }
+
+  .rapid-opportunity p,
+  .rapid-contact-detail {
+    font-size: 15px;
+  }
+
+  .rapid-campus-photo img {
+    height: 250px;
+  }
+
+  .rapid-map-container iframe {
+    height: 300px;
+  }
+
+}
+
+</style>
+
+<!-- MAIN CONTACT PAGE -->
+
+<div class="rapid-contact" markdown="0">
+
+<h1 class="rapid-contact-heading">
+Contact &amp; Opportunities
+</h1>
+
+<p class="rapid-contact-intro">
+We welcome inquiries from prospective students, researchers,
+academic institutions, and industry partners interested in
+research and collaboration with RAPID Lab.
+</p>
+
+<!-- CONTACT INFORMATION -->
+
+<div class="rapid-contact-main">
+
+<div class="rapid-contact-info">
+
+<h2>Contact Information</h2>
+
+<div class="rapid-contact-name">
+Dr. Taher Deemyad
+</div>
+
+<div class="rapid-contact-position">
+Assistant Professor of Mechanical Engineering
+<br>
+Director, RAPID Lab
+<br>
+South Dakota Mines
+</div>
+
+<div class="rapid-contact-detail">
+
+<i class="fas fa-envelope"></i>
+
+<div>
+<strong>Email</strong>
+<br>
+<a href="mailto:Taher.Deemyad@sdsmt.edu">
+Taher.Deemyad@sdsmt.edu
+</a>
+</div>
+
+</div>
+
+<div class="rapid-contact-detail">
+
+<i class="fas fa-building"></i>
+
+<div>
+<strong>Faculty Office</strong>
+<br>
+Classroom Building (CM), Room 321
+</div>
+
+</div>
+
+<div class="rapid-contact-detail">
+
+<i class="fas fa-map-marker-alt"></i>
+
+<div>
+<strong>RAPID Lab</strong>
+<br>
+Classroom Building (CM), Room 102
+</div>
+
+</div>
+
+<div class="rapid-contact-detail">
+
+<i class="fas fa-university"></i>
+
+<div>
+<strong>Mailing Address</strong>
+<br>
+Department of Mechanical Engineering
+<br>
+South Dakota Mines
+<br>
+501 E. Saint Joseph Street
+<br>
+Rapid City, SD 57701, USA
+</div>
+
+</div>
+
+</div>
+
+<!-- CAMPUS PHOTOGRAPH -->
+
+<div class="rapid-campus-photo">
+
+<img
+src="{{ '/images/sdsmt-campus.jpg' | relative_url }}"
+alt="South Dakota Mines campus in Rapid City, South Dakota"
+loading="lazy">
+
+<div class="rapid-campus-caption">
+South Dakota Mines — Rapid City, South Dakota
+</div>
+
+</div>
+
+</div>
+
+<!-- JOIN OUR LAB -->
+
+<section class="rapid-contact-section" id="join-our-lab">
+
+<h2>Join Our Lab</h2>
+
+<div class="rapid-opportunity-grid">
+
+<!-- GRADUATE STUDENTS -->
+
+<div class="rapid-opportunity">
+
+<div class="rapid-opportunity-icon">
+<i class="fas fa-graduation-cap"></i>
+</div>
+
+<h3>Prospective Graduate Students</h3>
+
+<p>
+RAPID Lab welcomes highly motivated MS and PhD students
+with research interests in robotics, mechatronics,
+autonomous systems, and intelligent mechanical design.
+</p>
+
+<p>
+Interested applicants are encouraged to contact the lab
+director with their CV, academic transcripts, and a brief
+statement of research interests.
+</p>
+
+<p>
+Graduate research assistantships may be available depending
+on research funding, project requirements, and applicant
+qualifications.
+</p>
+
+</div>
+
+<!-- UNDERGRADUATE STUDENTS -->
+
+<div class="rapid-opportunity">
+
+<div class="rapid-opportunity-icon">
+<i class="fas fa-book-open"></i>
+</div>
+
+<h3>Undergraduate Research Opportunities</h3>
+
+<p>
+We encourage undergraduate students interested in robotics,
+mechanical design, embedded systems, programming, and
+experimental research to participate in ongoing
+laboratory projects.
+</p>
+
+<p>
+Students interested in research opportunities should contact
+the lab director with a brief description of their technical
+background and research interests.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- RESEARCH AND PARTNERSHIPS -->
+
+<section class="rapid-contact-section" id="research-partnerships">
+
+<h2>Research &amp; Partnerships</h2>
+
+<div class="rapid-opportunity-grid">
+
+<!-- RESEARCH COLLABORATION -->
+
+<div class="rapid-opportunity">
+
+<div class="rapid-opportunity-icon">
+<i class="fas fa-project-diagram"></i>
+</div>
+
+<h3>Research Collaboration</h3>
+
+<p>
+RAPID Lab welcomes interdisciplinary collaborations with
+academic institutions, research laboratories, and government
+organizations to advance fundamental and applied research.
+</p>
+
+<p>
+We are interested in collaborative research initiatives,
+joint funding proposals, and scholarly publications.
+</p>
+
+</div>
+
+<!-- INDUSTRY PARTNERSHIPS -->
+
+<div class="rapid-opportunity">
+
+<div class="rapid-opportunity-icon">
+<i class="fas fa-handshake"></i>
+</div>
+
+<h3>Industry Partnerships</h3>
+
+<p>
+We welcome partnerships with industry to address complex
+engineering challenges through sponsored research,
+technology development, and applied engineering innovation.
+</p>
+
+<p>
+Areas of collaboration include robotics, industrial
+automation, intelligent mechanisms, system optimization,
+prototyping, and experimental validation.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LOCATION AND CAMPUS MAP -->
+
+<section class="rapid-contact-section" id="location">
+
+<h2>Find Us</h2>
+
+<div class="rapid-map-container">
+
+<iframe
+src="https://maps.google.com/maps?q=South%20Dakota%20Mines%2C%20501%20E%20Saint%20Joseph%20Street%2C%20Rapid%20City%2C%20SD%2057701&t=&z=15&ie=UTF8&iwloc=&output=embed"
+title="South Dakota Mines Campus Location"
+loading="lazy"
+allowfullscreen
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+</div>
+
+<div class="rapid-map-link">
+
+<a
+href="https://www.google.com/maps/search/?api=1&query=South+Dakota+Mines+Rapid+City"
+target="_blank"
+rel="noopener noreferrer">
+
+<i class="fas fa-external-link-alt"></i>
+View on Google Maps
+
+</a>
+
+</div>
+
+</section>
+
+</div>
