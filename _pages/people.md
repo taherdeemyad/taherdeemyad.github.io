@@ -386,19 +386,19 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Preston Quinn" loading="lazy">
-<h3>Preston Quinn, B.S.</h3>
+<h3>Preston Quinn (B.S.)</h3>
 <p>Email: <a href="mailto:EMAIL_ADDRESS">Preston.Quinn@mines.sdsmt.edu</a></p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Natalie Thayer" loading="lazy">
-<h3>Natalie Thayer, B.S.</h3>
+<h3>Natalie Thayer (B.S.)</h3>
 <p>Email: <a href="mailto:EMAIL_ADDRESS">Natalie.Thayer@mines.sdsmt.edu</a></p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Carrie Schubert" loading="lazy">
-<h3>Carrie Schubert, B.S.</h3>
+<h3>Carrie Schubert (B.S.)</h3>
 <p>Email: <a href="mailto:EMAIL_ADDRESS">Carrie.Schubert@mines.sdsmt.edu</a></p>
 </div>
 
@@ -414,7 +414,7 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 
 <div class="rapid-person">
 <img src="/images/Kyler%20Bingham.png" alt="Kyler Bingham" loading="lazy">
-<h3>Kyler Bingham, M.S.</h3>
+<h3>Kyler Bingham (M.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -422,7 +422,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Sara%20Sourani%20Yancheshmeh.jpg" alt="Sara Sourani Yancheshmeh" loading="lazy">
-<h3>Sara Sourani Yancheshmeh, M.S.</h3>
+<h3>Sara Sourani Yancheshmeh (M.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -430,7 +430,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Amir%20Hafezi.png" alt="Amir Hafezi" loading="lazy">
-<h3>Amir Hafezi, M.S.</h3>
+<h3>Amir Hafezi (M.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -438,7 +438,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Safal%20Lama.jpg" alt="Safal Lama" loading="lazy">
-<h3>Safal Lama, M.S.</h3>
+<h3>Safal Lama (M.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -446,7 +446,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Shaibal%20Das.jpg" alt="Shaibal Das" loading="lazy">
-<h3>Shaibal Das, M.S.</h3>
+<h3>Shaibal Das (M.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -464,7 +464,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/James%20Glencoe.jpg" alt="James Glencoe" loading="lazy">
-<h3>James Glencoe, B.S.</h3>
+<h3>James Glencoe (B.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -472,7 +472,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Michael%20Ladipo.jpg" alt="Michael Ladipo" loading="lazy">
-<h3>Michael Ladipo, B.S.</h3>
+<h3>Michael Ladipo (B.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -480,7 +480,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Payton%20Walker.JPG" alt="Payton Walker" loading="lazy">
-<h3>Payton Walker, B.S.</h3>
+<h3>Payton Walker (B.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -488,7 +488,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Juan%20Cortez%20Lopez.JPG" alt="Juan Cortez Lopez" loading="lazy">
-<h3>Juan Cortez Lopez, B.S.</h3>
+<h3>Juan Cortez Lopez (B.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -497,7 +497,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Matthew%20Berry.jpg" alt="Matthew Berry" loading="lazy">
-<h3>Matthew Berry, B.S.</h3>
+<h3>Matthew Berry (B.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -505,7 +505,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Jacob%20Lemrick.png" alt="Jacob Lemrick" loading="lazy">
-<h3>Jacob Lemrick, B.S.</h3>
+<h3>Jacob Lemrick (B.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -513,7 +513,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Wesley%20Thomas.jpg" alt="Wesley Thomas" loading="lazy">
-<h3>Wesley Thomas, B.S.</h3>
+<h3>Wesley Thomas (B.S.)</h3>
 <p>
 Idaho State University
 </p>
@@ -521,7 +521,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Parker%20Wegrowski.jpg" alt="Parker Wegrowski" loading="lazy">
-<h3>Parker Wegrowski, B.S.</h3>
+<h3>Parker Wegrowski (B.S.)</h3>
 <p>
 Idaho State University
 </p>
