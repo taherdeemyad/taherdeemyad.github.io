@@ -387,19 +387,19 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Preston Quinn" loading="lazy">
 <h3>Preston Quinn</h3>
-<p>Undergraduate Researcher</p>
+<p>Email: <a href="mailto:EMAIL_ADDRESS">Preston.Quinn@mines.sdsmt.edu</a></p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Natalie Thayer" loading="lazy">
 <h3>Natalie Thayer</h3>
-<p>Undergraduate Researcher</p>
+<p>Email: <a href="mailto:EMAIL_ADDRESS">Natalie.Thayer@mines.sdsmt.edu</a></p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Carrie Schubert" loading="lazy">
 <h3>Carrie Schubert</h3>
-<p>Undergraduate Researcher</p>
+<p>Email: <a href="mailto:EMAIL_ADDRESS">Carrie.Schubert@mines.sdsmt.edu</a></p>
 </div>
 
 </div>
