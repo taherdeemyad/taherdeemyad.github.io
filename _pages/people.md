@@ -386,19 +386,19 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Preston Quinn" loading="lazy">
-<h3>Preston Quinn</h3>
+<h3>Preston Quinn, B.S.</h3>
 <p>Email: <a href="mailto:EMAIL_ADDRESS">Preston.Quinn@mines.sdsmt.edu</a></p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Natalie Thayer" loading="lazy">
-<h3>Natalie Thayer</h3>
+<h3>Natalie Thayer, B.S.</h3>
 <p>Email: <a href="mailto:EMAIL_ADDRESS">Natalie.Thayer@mines.sdsmt.edu</a></p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Carrie Schubert" loading="lazy">
-<h3>Carrie Schubert</h3>
+<h3>Carrie Schubert, B.S.</h3>
 <p>Email: <a href="mailto:EMAIL_ADDRESS">Carrie.Schubert@mines.sdsmt.edu</a></p>
 </div>
 
@@ -446,7 +446,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Shaibal%20Das.jpg" alt="Shaibal Das" loading="lazy">
-<h3>Shaibal Das</h3>
+<h3>Shaibal Das, M.S.</h3>
 <p>
 Idaho State University
 </p>
@@ -464,7 +464,7 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/James%20Glencoe.jpg" alt="James Glencoe" loading="lazy">
-<h3>James Glencoe</h3>
+<h3>James Glencoe, B.S.</h3>
 <p>
 Idaho State University
 </p>
@@ -472,90 +472,57 @@ Idaho State University
 
 <div class="rapid-person">
 <img src="/images/Michael%20Ladipo.jpg" alt="Michael Ladipo" loading="lazy">
-<h3>Michael Ladipo</h3>
+<h3>Michael Ladipo, B.S.</h3>
 <p>
-Former Undergraduate Researcher<br>
-Idaho State University
-</p>
-</div>
-
-<div class="rapid-person">
-<img src="/images/bio-photo.jpg" alt="Dinesh Khanal" loading="lazy">
-<h3>Dinesh Khanal</h3>
-<p>
-Former Undergraduate Researcher<br>
-Idaho State University
-</p>
-</div>
-
-<div class="rapid-person">
-<img src="/images/bio-photo.jpg" alt="Christopher Zakrevski" loading="lazy">
-<h3>Christopher Zakrevski</h3>
-<p>
-Former Undergraduate Researcher<br>
 Idaho State University
 </p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/Payton%20Walker.JPG" alt="Payton Walker" loading="lazy">
-<h3>Payton Walker</h3>
+<h3>Payton Walker, B.S.</h3>
 <p>
-Former Undergraduate Researcher<br>
 Idaho State University
 </p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/Juan%20Cortez%20Lopez.JPG" alt="Juan Cortez Lopez" loading="lazy">
-<h3>Juan Cortez Lopez</h3>
+<h3>Juan Cortez Lopez, B.S.</h3>
 <p>
-Former Undergraduate Researcher<br>
 Idaho State University
 </p>
 </div>
 
-<div class="rapid-person">
-<img src="/images/bio-photo.jpg" alt="Mark Oak" loading="lazy">
-<h3>Mark Oak</h3>
-<p>
-Former Undergraduate Researcher<br>
-Idaho State University
-</p>
-</div>
 
 <div class="rapid-person">
 <img src="/images/Matthew%20Berry.jpg" alt="Matthew Berry" loading="lazy">
-<h3>Matthew Berry</h3>
+<h3>Matthew Berry, B.S.</h3>
 <p>
-Former Undergraduate Researcher<br>
 Idaho State University
 </p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/Jacob%20Lemrick.png" alt="Jacob Lemrick" loading="lazy">
-<h3>Jacob Lemrick</h3>
+<h3>Jacob Lemrick, B.S.</h3>
 <p>
-Former Undergraduate Researcher<br>
 Idaho State University
 </p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/Wesley%20Thomas.jpg" alt="Wesley Thomas" loading="lazy">
-<h3>Wesley Thomas</h3>
+<h3>Wesley Thomas, B.S.</h3>
 <p>
-Former Undergraduate Researcher<br>
 Idaho State University
 </p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/Parker%20Wegrowski.jpg" alt="Parker Wegrowski" loading="lazy">
-<h3>Parker Wegrowski</h3>
+<h3>Parker Wegrowski, B.S.</h3>
 <p>
-Former Undergraduate Researcher<br>
 Idaho State University
 </p>
 </div>
