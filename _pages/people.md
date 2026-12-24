@@ -73,7 +73,7 @@
 
 <div class="rapid-person">
 <img src="/images/Hanieh%20Bazargani.jpg" alt="Hanieh Bazargani" loading="lazy">
-<h3>Hanieh Bazargani</h3>
+<h3>Khadijeh (Hanieh) Bazargani</h3>
 <p>Graduate Researcher</p>
 </div>
 
