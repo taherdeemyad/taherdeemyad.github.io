@@ -32,7 +32,7 @@ classes: wide
   flex-direction: column;
   justify-content: flex-start;
   align-self: start;
-  gap: 55px;
+  gap: 45px;
   border-right: 1px solid #d5d5d5;
   padding-right: 20px;
   font-size: 17px;
