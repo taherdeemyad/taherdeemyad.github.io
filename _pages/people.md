@@ -359,20 +359,20 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Semonti Banik" loading="lazy">
-<h3>Semonti Banik (Ph.D.)</h3>
-<p>Email: <a href="mailto:EMAIL_ADDRESS">EMAIL_ADDRESS</a></p>
+<h3>Semonti Banik (M.S.)</h3>
+<p>Email: <a href="mailto:Semonti.Banik@mines.sdsmt.edu">EMAIL_ADDRESS</a></p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/Hanieh%20Bazargani.jpg" alt="Hanieh Bazargani" loading="lazy">
 <h3>Khadijeh (Hanieh) Bazargani (M.S.)</h3>
-<p>Email: <a href="mailto:EMAIL_ADDRESS">EMAIL_ADDRESS</a></p>
+<p>Email: <a href="mailto:Khadijeh.Bazargani@mines.sdsmt.edu">EMAIL_ADDRESS</a></p>
 </div>
 
 <div class="rapid-person">
 <img src="/images/bio-photo.jpg" alt="Gabriel Oluwatobi Ladipo" loading="lazy">
 <h3>Gabriel Oluwatobi Ladipo (M.S.)</h3>
-<p>Email: <a href="mailto:EMAIL_ADDRESS">EMAIL_ADDRESS</a></p>
+<p>Email: <a href="mailto:Gabriel.Ladipo@mines.sdsmt.edu">EMAIL_ADDRESS</a></p>
 </div>
 
 </div>
