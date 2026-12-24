@@ -8,7 +8,7 @@ classes: wide
 
 <div style="max-width: 1500px; margin: 0 auto;" markdown="0">
 <h1>Faculty &amp; Lab Director</h1>
-<div style="display: flex; flex-wrap: wrap; gap: 80px; align-items: flex-start; margin-bottom: 50px;" markdown="0">
+<div style="display: flex; flex-wrap: wrap; gap: 120px; align-items: flex-start; margin-bottom: 50px;" markdown="0">
 <div style="flex: 1 1 250px; max-width: 320px;">
 
 <img src="/images/Taher-deemyad.jpg"
