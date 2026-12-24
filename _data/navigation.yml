@@ -1,6 +1,3 @@
-
-# RAPID Lab website navigation
-
 main:
   - title: "Home"
     url: /
@@ -17,14 +14,8 @@ main:
   - title: "Teaching"
     url: /teaching/
 
-  - title: "News"
-    url: /news/
-
   - title: "Gallery"
     url: /gallery/
-
-  - title: "Join Us"
-    url: /join-us/
 
   - title: "Contact"
     url: /contact/
