@@ -292,7 +292,6 @@ classes: wide
 
 {% assign journals = journal_data | strip | newline_to_br | split: '<br />' %}
 {% assign conferences = conference_data | strip | newline_to_br | split: '<br />' %}
-{% assign total_papers = journals.size | plus: conferences.size %}
 
 <!-- MAIN PAGE -->
 
@@ -329,13 +328,13 @@ classes: wide
 <div class="rapid-pub-stats">
 
 <div class="rapid-pub-stat">
-<div class="rapid-pub-number">{{ total_papers }}</div>
-<div class="rapid-pub-label">Peer-Reviewed Publications</div>
+<div class="rapid-pub-number">{{ journals.size }}</div>
+<div class="rapid-pub-label">Journal Articles</div>
 </div>
 
 <div class="rapid-pub-stat">
-<div class="rapid-pub-number">{{ journals.size }}</div>
-<div class="rapid-pub-label">Journal Articles</div>
+<div class="rapid-pub-number">{{ conferences.size }}</div>
+<div class="rapid-pub-label">Peer-Reviewed Conference Papers</div>
 </div>
 
 <div class="rapid-pub-stat">
@@ -411,7 +410,7 @@ classes: wide
 
 <section class="rapid-pub-section" id="conference-papers">
 
-<h2>Conference Papers ({{ conferences.size }})</h2>
+<h2>Peer-Reviewed Conference Papers ({{ conferences.size }})</h2>
 
 {% for entry in conferences %}
 {% assign paper = entry | strip | split: '|' %}
