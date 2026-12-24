@@ -41,7 +41,7 @@ classes: wide
  <p>
    
  <p>
-His research lies at the intersection of robotics, intelligent mechanical design, autonomous systems, and artificial intelligence, with an emphasis on developing adaptive robotic systems capable of operating in complex and uncertain environments. His research integrates mechanism design, kinematics and dynamics, sensing, control, computational modeling, and machine learning to advance robotic mobility, manipulation, perception, and human–robot interaction.
+   His research lies at the intersection of robotics, intelligent mechanical design, autonomous systems, and artificial intelligence, with an emphasis on developing adaptive robotic systems capable of operating in complex and uncertain environments. His research integrates mechanism design, kinematics and dynamics, sensing, control, computational modeling, and machine learning to advance robotic mobility, manipulation, perception, and human–robot interaction.
  <p>  
    
  <p>
