@@ -6,14 +6,185 @@ author_profile: false
 classes: wide
 ---
 
-<div style="max-width: 1500px; margin: 0 auto;" markdown="0">
-<h1>Faculty &amp; Lab Director</h1>
-<div style="display: flex; flex-wrap: wrap; gap: 120px; align-items: flex-start; margin-bottom: 50px;" markdown="0">
-<div style="flex: 1 1 250px; max-width: 320px;">
+
+<style>
+.rapid-faculty-section {
+  max-width: 1650px;
+  margin: 0 auto 60px;
+}
+
+.rapid-faculty-heading {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #dce3e9;
+}
+
+.rapid-faculty-grid {
+  display: grid;
+  grid-template-columns: 210px 320px minmax(0, 1fr);
+  column-gap: 50px;
+  align-items: start;
+}
+
+/* Professional links */
+.rapid-faculty-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: stretch;
+  border-right: 1px solid #d5d5d5;
+  padding-right: 20px;
+  font-size: 17px;
+}
+
+.rapid-faculty-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #16849b;
+  text-decoration: none;
+}
+
+.rapid-faculty-links a:hover {
+  color: #17324d;
+  text-decoration: underline;
+}
+
+.rapid-faculty-links i {
+  width: 24px;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* Faculty photograph and information */
+.rapid-faculty-profile img {
+  display: block;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.rapid-faculty-profile h2 {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.rapid-faculty-profile p {
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Biography */
+.rapid-faculty-bio {
+  min-width: 0;
+  padding-left: 70px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.rapid-faculty-bio h2 {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.rapid-faculty-bio p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 1200px) {
+  .rapid-faculty-grid {
+    grid-template-columns: 180px 260px minmax(0, 1fr);
+    column-gap: 30px;
+  }
+
+  .rapid-faculty-bio {
+    padding-left: 10px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .rapid-faculty-grid {
+    grid-template-columns: 180px minmax(0, 320px);
+    row-gap: 35px;
+  }
+
+  .rapid-faculty-bio {
+    grid-column: 1 / -1;
+    padding-left: 0;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .rapid-faculty-grid {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+  }
+
+  .rapid-faculty-links {
+    border-right: none;
+    padding-right: 0;
+    gap: 15px;
+  }
+
+  .rapid-faculty-profile {
+    max-width: 320px;
+  }
+
+  .rapid-faculty-bio {
+    grid-column: auto;
+    text-align: left;
+  }
+}
+</style>
+
+<div class="rapid-faculty-section" markdown="0">
+
+<h1 class="rapid-faculty-heading">Faculty &amp; Lab Director</h1>
+
+<div class="rapid-faculty-grid">
+
+<!-- LEFT COLUMN: PROFESSIONAL LINKS -->
+
+<div class="rapid-faculty-links">
+
+{% if site.author.email %}
+<a href="mailto:{{ site.author.email }}">
+<i class="fas fa-envelope"></i> Email
+</a>
+{% endif %}
+
+<a href="{{ site.author.googlescholar }}">
+<i class="fas fa-graduation-cap"></i> Google Scholar
+</a>
+
+<a href="{{ site.author.orcid }}">
+<i class="fab fa-orcid"></i> ORCID
+</a>
+
+<a href="{{ site.author.researchgate }}">
+<i class="fab fa-researchgate"></i> ResearchGate
+</a>
+
+<a href="https://www.linkedin.com/in/taher-deemyad-09938376/">
+<i class="fab fa-linkedin"></i> LinkedIn
+</a>
+
+<a href="https://github.com/taherdeemyad">
+<i class="fab fa-github"></i> GitHub
+</a>
+
+<a href="/cv/">
+<i class="fas fa-file-alt"></i> Curriculum Vitae
+</a>
+
+</div>
+
+<!-- MIDDLE COLUMN: FACULTY PROFILE -->
+
+<div class="rapid-faculty-profile">
 
 <img src="/images/Taher-deemyad.jpg"
-     alt="Dr. Taher Deemyad"
-     style="width: 100%; border-radius: 4px;">
+     alt="Dr. Taher Deemyad">
 
 <h2>Taher Deemyad, Ph.D.</h2>
 
@@ -24,23 +195,13 @@ Director of RAPID Lab<br>
 South Dakota Mines
 </p>
 
-<p style="line-height: 1.9;">
-{% if site.author.email %}
-<a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope"></i> Email</a><br>
-{% endif %}
-<a href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap"></i> Google Scholar</a><br>
-<a href="{{ site.author.orcid }}"><i class="fab fa-orcid"></i> ORCID</a><br>
-<a href="{{ site.author.researchgate }}"><i class="fab fa-researchgate"></i> ResearchGate</a><br>
-<a href="https://www.linkedin.com/in/taher-deemyad-09938376/"><i class="fab fa-linkedin"></i> LinkedIn</a><br>
-<a href="https://github.com/taherdeemyad"><i class="fab fa-github"></i> GitHub</a><br>
-<a href="/cv/"><i class="fas fa-file-alt"></i> Curriculum Vitae</a>
-</p>
-
 </div>
 
-<div style="flex: 2 1 350px; min-width: 0; line-height: 1.7; text-align: justify;">
+<!-- RIGHT COLUMN: BIOGRAPHY -->
 
-<h2 style="margin-top: 0; padding-top: 0;">Biography</h2>
+<div class="rapid-faculty-bio">
+
+<h2>Biography</h2>
 
 <p>
 Dr. Taher Deemyad is an Assistant Professor of Mechanical Engineering at South Dakota Mines and the founding director of the Robotics, Autonomy, Perception, and Intelligent Design (RAPID) Laboratory. He received his Ph.D. in Mechanical Engineering from Idaho State University, specializing in robotics and autonomous systems. Prior to joining South Dakota Mines, he served as a Visiting Assistant Professor and subsequently as an Assistant Professor at Idaho State University, where he directed the ISU Robotics Lab.
@@ -59,7 +220,9 @@ Dr. Deemyad's research is supported by the National Science Foundation (NSF). Hi
 </p>
 
 </div>
+
 </div>
+
 </div>
 
 <style>
