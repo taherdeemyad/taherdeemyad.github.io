@@ -1,120 +1,170 @@
-{% include base_path %}
-
-<header class="rapid-header">
-
-    <div class="rapid-brand">
-        <a href="{{ base_path }}/" class="rapid-title">
-            RAPID Lab
-        </a>
-
-        <div class="rapid-subtitle">
-            Robotics, Autonomy, Perception, and Intelligent Design
-        </div>
-
-        <div class="rapid-university">
-            South Dakota Mines
-        </div>
-    </div>
-
-    <nav class="rapid-navigation" aria-label="Main navigation">
-        {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-                {% assign domain = '' %}
-            {% else %}
-                {% assign domain = base_path %}
-            {% endif %}
-
-            <a href="{{ domain }}{{ link.url }}"
-               {% if page.url == link.url %}class="active" aria-current="page"{% endif %}>
-                {{ link.title }}
-            </a>
-        {% endfor %}
-    </nav>
-
-</header>
 
 <style>
 
-.rapid-header {
-    background-color: #213241;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 25px;
-    padding: 22px 35px;
+.rapid-masthead {
+    background-color: #1D303F;
     width: 100%;
-    box-sizing: border-box;
+    padding: 20px 0;
 }
 
+.rapid-header-container {
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* RAPID Lab branding */
+
 .rapid-brand {
-    text-align: left;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none !important;
 }
 
 .rapid-title {
     font-size: 36px;
     font-weight: 700;
-    color: white !important;
-    text-decoration: none !important;
     line-height: 1.2;
+    color: #87CEFA;
+    margin-bottom: 8px;
 }
 
 .rapid-subtitle {
     font-size: 14px;
-    margin-top: 8px;
-    color: #e4eaf0;
+    font-weight: 400;
+    color: #FFFFFF;
+    line-height: 1.5;
 }
 
 .rapid-university {
     font-size: 14px;
+    font-weight: 400;
+    color: #FFFFFF;
     margin-top: 3px;
-    color: #e4eaf0;
 }
+
+/* Navigation menu */
 
 .rapid-navigation {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
     gap: 25px;
-    flex-wrap: wrap;
 }
 
 .rapid-navigation a {
-  color: white !important;
-  font-size: 18px;
-  font-weight: 600;
-  text-decoration: none !important;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.25s ease;
 }
 
 .rapid-navigation a:hover,
-.rapid-navigation a.active {
-    color: #9ed4ff !important;
+.rapid-navigation a:focus-visible {
+    color: #87CEFA;
 }
 
-@media (max-width: 1000px) {
-    .rapid-header {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 20px;
+/* Large desktop screens */
+
+@media screen and (min-width: 1400px) {
+
+    .rapid-brand {
+        margin-left: 60px;
     }
 
     .rapid-navigation {
-        justify-content: flex-start;
-        gap: 18px;
+        margin-right: 130px;
+    }
+
+}
+
+/* Tablets and smaller screens */
+
+@media screen and (max-width: 1100px) {
+
+    .rapid-header-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .rapid-navigation {
+        flex-wrap: wrap;
+        gap: 15px 25px;
+    }
+
+}
+
+/* Mobile screens */
+
+@media screen and (max-width: 600px) {
+
+    .rapid-header-container {
+        padding: 0 20px;
     }
 
     .rapid-title {
         font-size: 30px;
     }
-}
-@media screen and (min-width: 1400px) {
-  .rapid-brand {
-    margin-left: 60px;
-  }
 
-  .rapid-navigation {
-    margin-right: 130px;
-  }
+    .rapid-subtitle,
+    .rapid-university {
+        font-size: 12px;
+    }
+
+    .rapid-navigation {
+        gap: 12px 18px;
+    }
+
+    .rapid-navigation a {
+        font-size: 15px;
+    }
+
 }
+
 </style>
+
+<header class="rapid-masthead">
+
+    <div class="rapid-header-container">
+
+        <a class="rapid-brand"
+           href="{{ '/' | relative_url }}">
+
+            <span class="rapid-title">
+                RAPID Lab
+            </span>
+
+            <span class="rapid-subtitle">
+                Robotics, Autonomy, Perception, and Intelligent Design
+            </span>
+
+            <span class="rapid-university">
+                South Dakota Mines
+            </span>
+
+        </a>
+
+        <nav class="rapid-navigation" aria-label="Main navigation">
+
+            <a href="{{ '/' | relative_url }}">Home</a>
+
+            <a href="{{ '/research/' | relative_url }}">Research</a>
+
+            <a href="{{ '/people/' | relative_url }}">People</a>
+
+            <a href="{{ '/publications/' | relative_url }}">Publications</a>
+
+            <a href="{{ '/teaching/' | relative_url }}">Teaching</a>
+
+            <a href="{{ '/contact/' | relative_url }}">Contact</a>
+
+        </nav>
+
+    </div>
+
+</header>
