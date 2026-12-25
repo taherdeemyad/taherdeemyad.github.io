@@ -1,64 +1,94 @@
 ---
-layout: archive
-title: "CV"
+layout: single
+title: ""
 permalink: /cv/
-author_profile: true
-redirect_from:
-  - /resume
+author_profile: false
+classes: wide
 ---
 
-{% include base_path %}
+<style>
+.rapid-cv {
+    max-width: 1400px;
+    margin: 0 auto 50px;
+    padding: 0 20px;
+    text-align: center;
+}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+.rapid-cv h1 {
+    font-size: 36px;
+    color: #17324d;
+    margin-bottom: 20px;
+}
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+.rapid-cv h2 {
+    font-size: 25px;
+    color: #17324d;
+    margin-bottom: 8px;
+}
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+.rapid-cv p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+.cv-download {
+    display: inline-block;
+    background-color: #17324d;
+    color: #ffffff !important;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none !important;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 15px 0 30px;
+}
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+.cv-download:hover {
+    background-color: #16849b;
+}
+
+.cv-preview {
+    width: 100%;
+    height: 1100px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .cv-preview {
+        height: 650px;
+    }
+
+    .rapid-cv h1 {
+        font-size: 28px;
+    }
+}
+</style>
+
+<div class="rapid-cv">
+
+    <h1>Curriculum Vitae</h1>
+
+    <h2>Dr. Taher Deemyad</h2>
+
+    <p>
+        Assistant Professor of Mechanical Engineering<br>
+        South Dakota Mines
+    </p>
+
+    <a class="cv-download"
+       href="{{ '/files/Taher-Deemyad-CV.pdf' | relative_url }}"
+       target="_blank"
+       rel="noopener noreferrer">
+        <i class="fas fa-file-pdf"></i>
+        Download Full Curriculum Vitae (PDF)
+    </a>
+
+    <iframe
+        class="cv-preview"
+        src="{{ '/files/Taher-Deemyad-CV.pdf' | relative_url }}"
+        title="Curriculum Vitae of Dr. Taher Deemyad">
+    </iframe>
+
+</div>
