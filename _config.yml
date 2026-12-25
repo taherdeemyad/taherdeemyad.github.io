@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "RAPID Lab"
+title                    : "RAPID Lab | Dr. Taher Deemyad"
 title_separator          : "-"
 name                     : &name "RAPID Lab"
-description              : &description "Robotics, Autonomy, Perception, and Intelligent Design Laboratory at South Dakota Mines"
+description              : &description "RAPID Lab (Robotics, Autonomy, Perception, and Intelligent Design) at South Dakota Mines, directed by Dr. Taher Deemyad. Research in robotics, autonomous systems, mechatronics, assistive robotics, intelligent mechanisms, and artificial intelligence."
 url                      : "https://taherdeemyad.github.io"
 baseurl                  : ""
 repository               : "taherdeemyad/taherdeemyad.github.io"
@@ -21,13 +21,13 @@ repository               : "taherdeemyad/taherdeemyad.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "Taher-deemyad.jpg"
   name             : "Dr. Taher Deemyad"
   pronouns         :
-  bio              : "Assistant Professor of Mechanical Engineering | Director of RAPID Lab"
+  bio              : "Assistant Professor of Mechanical Engineering and Director of RAPID Lab at South Dakota Mines"
   location         : "Rapid City, South Dakota, USA"
-  employer         : "South Dakota Mines"
-  uri              :
+  employer         : "South Dakota School of Mines & Technology"
+  uri              : "https://taherdeemyad.github.io/"
   email            : taher.deemyad@sdsmt.edu
 
   # Academic websites
@@ -93,7 +93,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
@@ -123,8 +123,8 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
-  path                   : # blank (default) uses feed.xml
+  hide                   : true     # change to true to hide the RSS feed in the footer
+  path                   :
 
 
 # SEO Related
@@ -141,14 +141,20 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : og-image.png   # Social media default site image (lives in /images/)
-og_description           :  # Social media default site image description
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
+
+og_image                 : Taher-deemyad.jpg
+og_description           : "RAPID Lab at South Dakota Mines | Robotics, Autonomy, Perception, and Intelligent Design | Dr. Taher Deemyad"
+
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Dr. Taher Deemyad"
+  links:
+    - "https://taherdeemyad.github.io/"
+    - "https://scholar.google.com/citations?user=z6UJTMYAAAAJ"
+    - "https://orcid.org/0000-0001-7200-6290"
+    - "https://www.researchgate.net/profile/Taher-Deemyad"
+    - "https://www.linkedin.com/in/taher-deemyad-09938376/"
+    - "https://github.com/taherdeemyad"
 
 
 # Analytics
